@@ -5,77 +5,94 @@
     <link rel="icon" href="/favicon_bg.png">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="generator" content="Astro v7.1.4">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&family=Source+Code+Pro:wght@400;500;600&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
     <title>Vocabulary · OncoMechanome</title>
-    <!-- Before first paint, so a desktop reader who folded the menu away does not see it flash open
-         on every page. Only the desktop choice is remembered; on a phone the menu always starts
-         closed. -->
-    <script>
-      try {
-        if (localStorage.getItem("oncomechanome:nav-collapsed") === "1") {
-          document.documentElement.dataset.navCollapsed = "";
-        }
-      } catch {}
-    </script><link rel="stylesheet" href="/_astro/Layout.DTXNr5OD.css"></head>
-  <body class="min-h-screen bg-slate-50 text-slate-900">
-    <!-- The top bar: always on a phone, where the menu is a drawer behind it; on a desktop only once
-         the sidebar has been folded away, to bring it back. -->
-    <header id="topbar" class="sticky top-0 z-30 flex h-14 items-center gap-3 border-b border-slate-200 bg-white px-4">
-      <button type="button" id="nav-open" aria-controls="sidebar" aria-expanded="false" aria-label="Open the menu" class="-ml-2 rounded p-2 text-slate-700 hover:bg-slate-100">
-        <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-          <path d="M4 6h16M4 12h16M4 18h16"></path>
-        </svg>
-      </button>
-      <a href="/" class="flex items-center gap-2 font-semibold tracking-tight">
-        <img src="/favicon_black.svg" alt="" class="h-8 w-8 rounded object-cover">
-        OncoMechanome
-      </a>
+  <link rel="stylesheet" href="/_astro/Layout.CHgzFCSo.css"></head>
+  <body class="min-h-screen">
+    <!-- Five destinations fit on one line, and the chain graph needs the full width: a header, not a
+         sidebar. On a phone the nav wraps under the logo instead of hiding behind a drawer. -->
+    <header class="border-b border-line bg-paper">
+      <div class="mx-auto flex max-w-[1440px] flex-wrap items-center gap-x-8 gap-y-3 px-4 py-3.5 sm:px-8 lg:px-14">
+        <a href="/" class="flex items-center gap-2.5 no-underline">
+          <img src="/favicon_black.svg" alt="" class="h-9 w-9">
+          <span class="font-display text-[19px] font-bold tracking-tight">OncoMechanome</span>
+        </a>
+        <nav aria-label="Main" class="order-3 flex w-full flex-wrap gap-1 sm:order-none sm:w-auto">
+          <a href="/" class="rounded-lg px-3 py-2 text-[15px] font-medium no-underline hover:bg-surface-2 hover:text-ink text-ink-2">
+                  Coverage
+                </a><a href="/genes" class="rounded-lg px-3 py-2 text-[15px] font-medium no-underline hover:bg-surface-2 hover:text-ink text-ink-2">
+                  Genes
+                </a><a href="/runs" class="rounded-lg px-3 py-2 text-[15px] font-medium no-underline hover:bg-surface-2 hover:text-ink text-ink-2">
+                  Runs
+                </a><a href="/stats" class="rounded-lg px-3 py-2 text-[15px] font-medium no-underline hover:bg-surface-2 hover:text-ink text-ink-2">
+                  Stats
+                </a><a href="/map" class="rounded-lg px-3 py-2 text-[15px] font-medium no-underline hover:bg-surface-2 hover:text-ink text-ink-2">
+                  Map
+                </a><a href="/docs" aria-current="page" class="rounded-lg px-3 py-2 text-[15px] font-medium no-underline hover:bg-surface-2 hover:text-ink bg-surface-2 font-semibold text-ink">
+                  Docs
+                </a>
+        </nav>
+        <div class="ml-auto w-full max-w-[300px] min-w-[200px] flex-1 sm:flex-none">
+          <style>astro-island,astro-slot,astro-static-slot{display:contents}</style><script>(()=>{var l=(n,t)=>{let i=async()=>{await(await n())()},e=typeof t.value=="object"?t.value:void 0,s={timeout:e==null?void 0:e.timeout};"requestIdleCallback"in window?window.requestIdleCallback(i,s):setTimeout(i,s.timeout||200)};(self.Astro||(self.Astro={})).idle=l;window.dispatchEvent(new Event("astro:idle"));})();</script><script>(()=>{var g=Object.defineProperty;var w=(a,s,c)=>s in a?g(a,s,{enumerable:!0,configurable:!0,writable:!0,value:c}):a[s]=c;var l=(a,s,c)=>w(a,typeof s!="symbol"?s+"":s,c);var E=new Set(["__proto__","constructor","prototype"]);{let a={0:t=>y(t),1:t=>c(t),2:t=>new RegExp(t),3:t=>new Date(t),4:t=>new Map(c(t)),5:t=>new Set(c(t)),6:t=>BigInt(t),7:t=>new URL(t),8:t=>new Uint8Array(t),9:t=>new Uint16Array(t),10:t=>new Uint32Array(t),11:t=>Number.POSITIVE_INFINITY*t},s=t=>{let[p,e]=t;return p in a?a[p](e):void 0},c=t=>t.map(s),y=t=>typeof t!="object"||t===null?t:Object.fromEntries(Object.entries(t).map(([p,e])=>[p,s(e)]));class f extends HTMLElement{constructor(){super(...arguments);l(this,"Component");l(this,"hydrator");l(this,"hydrate",async()=>{var b;if(!this.hydrator||!this.isConnected)return;let e=(b=this.parentElement)==null?void 0:b.closest("astro-island[ssr]");if(e){e.addEventListener("astro:hydrate",this.hydrate,{once:!0});return}let r=this.querySelectorAll("astro-slot"),n={},d=this.querySelectorAll("template[data-astro-template]");for(let o of d){let i=o.closest(this.tagName);i!=null&&i.isSameNode(this)&&(n[o.getAttribute("data-astro-template")||"default"]=o.innerHTML,o.remove())}for(let o of r){let i=o.closest(this.tagName);i!=null&&i.isSameNode(this)&&(n[o.getAttribute("name")||"default"]=o.innerHTML)}let u;try{u=this.hasAttribute("props")?y(JSON.parse(this.getAttribute("props"))):{}}catch(o){let i=this.getAttribute("component-url")||"<unknown>",v=this.getAttribute("component-export");throw v&&(i+=` (export ${v})`),console.error(`[hydrate] Error parsing props for component ${i}`,this.getAttribute("props"),o),o}let h;await this.hydrator(this)(this.Component,u,n,{client:this.getAttribute("client")}),this.removeAttribute("ssr"),this.dispatchEvent(new CustomEvent("astro:hydrate"))});l(this,"unmount",()=>{this.isConnected||this.dispatchEvent(new CustomEvent("astro:unmount"))})}disconnectedCallback(){document.removeEventListener("astro:after-swap",this.unmount),document.addEventListener("astro:after-swap",this.unmount,{once:!0})}connectedCallback(){if(!this.hasAttribute("await-children")||document.readyState==="interactive"||document.readyState==="complete")this.childrenConnectedCallback();else{let e=()=>{document.removeEventListener("DOMContentLoaded",e),r.disconnect(),this.childrenConnectedCallback()},r=new MutationObserver(()=>{var n;((n=this.lastChild)==null?void 0:n.nodeType)===Node.COMMENT_NODE&&this.lastChild.nodeValue==="astro:end"&&(this.lastChild.remove(),e())});r.observe(this,{childList:!0}),document.addEventListener("DOMContentLoaded",e)}}async childrenConnectedCallback(){let e=this.getAttribute("before-hydration-url");e&&await import(e),this.start()}getRetryImportUrl(e){let r=new URL(e,document.baseURI);return r.searchParams.set("astro-retry",Date.now().toString()),r.toString()}async importWithRetry(e){try{return await import(e)}catch(r){return await new Promise(n=>setTimeout(n,1e3)),import(this.getRetryImportUrl(e))}}handleHydrationError(e){let r=this.getAttribute("component-url"),n=new CustomEvent("astro:hydration-error",{cancelable:!0,bubbles:!0,composed:!0,detail:{error:e,componentUrl:r}});this.dispatchEvent(n)&&console.error(`[astro-island] Error hydrating ${r}`,e)}async start(){let e=JSON.parse(this.getAttribute("opts")),r=this.getAttribute("client");if(Astro[r]===void 0){window.addEventListener(`astro:${r}`,()=>this.start(),{once:!0});return}try{await Astro[r](async()=>{let n=this.getAttribute("renderer-url");try{let[d,{default:u}]=await Promise.all([this.importWithRetry(this.getAttribute("component-url")),n?this.importWithRetry(n):Promise.resolve({default:()=>()=>{}})]),h=this.getAttribute("component-export")||"default";if(h.includes(".")){this.Component=d;for(let m of h.split(".")){if(E.has(m)||!this.Component||typeof this.Component!="object"&&typeof this.Component!="function"||!Object.hasOwn(this.Component,m))throw new Error(`Invalid component export path: ${h}`);this.Component=this.Component[m]}}else{if(E.has(h))throw new Error(`Invalid component export path: ${h}`);this.Component=d[h]}return this.hydrator=u,this.hydrate}catch(d){return this.handleHydrationError(d),()=>{}}},e,this)}catch(n){this.handleHydrationError(n)}}attributeChangedCallback(){this.hydrate()}}l(f,"observedAttributes",["props"]),customElements.get("astro-island")||customElements.define("astro-island",f)}})();</script><astro-island uid="1Rj1rM" component-url="/_astro/SiteSearch.ClZyH2g3.js" component-export="default" renderer-url="/_astro/client.svelte.C-yeAsP6.js" props="{&quot;base&quot;:[0,&quot;/&quot;]}" ssr client="idle" opts="{&quot;name&quot;:&quot;SiteSearch&quot;,&quot;value&quot;:true}" await-children><!--[--><div class="relative"><input value="" type="search" placeholder="BRAF V600E…   Ctrl K" aria-label="Search a gene or variant" class="min-h-10 w-full rounded-lg border border-slate-300 bg-white px-3 text-[15px]"/> <!--[-1--><!--]--></div><!--]--><!--astro:end--></astro-island>
+        </div>
+      </div>
+      <p class="border-t border-line bg-surface px-4 py-1.5 text-center text-sm text-ink-2 sm:px-8 lg:px-14">
+            Read-only snapshot: no review actions.
+          </p>
     </header>
 
-    <div id="nav-backdrop" class="fixed inset-0 z-40 bg-slate-900/40"></div>
-
-    <div class="flex min-h-screen">
-      <aside id="sidebar" class="fixed inset-y-0 left-0 z-50 flex w-64 flex-col overflow-y-auto border-r border-slate-200 bg-white p-4 transition-transform duration-200">
-        <div class="mb-6 flex items-center justify-between gap-2">
-          <a href="/" class="flex min-w-0 items-center gap-2 font-semibold tracking-tight">
-            <img src="/favicon_black.svg" alt="" class="h-9 w-9 shrink-0 rounded object-cover">
-            OncoMechanome
-          </a>
-          <button type="button" id="nav-close" aria-controls="sidebar" aria-label="Hide the menu" title="Hide the menu" class="shrink-0 rounded p-1.5 text-slate-400 hover:bg-slate-100 hover:text-slate-700">
-            <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M15 18l-6-6 6-6"></path>
-            </svg>
-          </button>
-        </div>
-        <div class="mb-4">
-          <style>astro-island,astro-slot,astro-static-slot{display:contents}</style><script>(()=>{var l=(n,t)=>{let i=async()=>{await(await n())()},e=typeof t.value=="object"?t.value:void 0,s={timeout:e==null?void 0:e.timeout};"requestIdleCallback"in window?window.requestIdleCallback(i,s):setTimeout(i,s.timeout||200)};(self.Astro||(self.Astro={})).idle=l;window.dispatchEvent(new Event("astro:idle"));})();</script><script>(()=>{var g=Object.defineProperty;var w=(a,s,c)=>s in a?g(a,s,{enumerable:!0,configurable:!0,writable:!0,value:c}):a[s]=c;var l=(a,s,c)=>w(a,typeof s!="symbol"?s+"":s,c);var E=new Set(["__proto__","constructor","prototype"]);{let a={0:t=>y(t),1:t=>c(t),2:t=>new RegExp(t),3:t=>new Date(t),4:t=>new Map(c(t)),5:t=>new Set(c(t)),6:t=>BigInt(t),7:t=>new URL(t),8:t=>new Uint8Array(t),9:t=>new Uint16Array(t),10:t=>new Uint32Array(t),11:t=>Number.POSITIVE_INFINITY*t},s=t=>{let[p,e]=t;return p in a?a[p](e):void 0},c=t=>t.map(s),y=t=>typeof t!="object"||t===null?t:Object.fromEntries(Object.entries(t).map(([p,e])=>[p,s(e)]));class f extends HTMLElement{constructor(){super(...arguments);l(this,"Component");l(this,"hydrator");l(this,"hydrate",async()=>{var b;if(!this.hydrator||!this.isConnected)return;let e=(b=this.parentElement)==null?void 0:b.closest("astro-island[ssr]");if(e){e.addEventListener("astro:hydrate",this.hydrate,{once:!0});return}let r=this.querySelectorAll("astro-slot"),n={},d=this.querySelectorAll("template[data-astro-template]");for(let o of d){let i=o.closest(this.tagName);i!=null&&i.isSameNode(this)&&(n[o.getAttribute("data-astro-template")||"default"]=o.innerHTML,o.remove())}for(let o of r){let i=o.closest(this.tagName);i!=null&&i.isSameNode(this)&&(n[o.getAttribute("name")||"default"]=o.innerHTML)}let u;try{u=this.hasAttribute("props")?y(JSON.parse(this.getAttribute("props"))):{}}catch(o){let i=this.getAttribute("component-url")||"<unknown>",v=this.getAttribute("component-export");throw v&&(i+=` (export ${v})`),console.error(`[hydrate] Error parsing props for component ${i}`,this.getAttribute("props"),o),o}let h;await this.hydrator(this)(this.Component,u,n,{client:this.getAttribute("client")}),this.removeAttribute("ssr"),this.dispatchEvent(new CustomEvent("astro:hydrate"))});l(this,"unmount",()=>{this.isConnected||this.dispatchEvent(new CustomEvent("astro:unmount"))})}disconnectedCallback(){document.removeEventListener("astro:after-swap",this.unmount),document.addEventListener("astro:after-swap",this.unmount,{once:!0})}connectedCallback(){if(!this.hasAttribute("await-children")||document.readyState==="interactive"||document.readyState==="complete")this.childrenConnectedCallback();else{let e=()=>{document.removeEventListener("DOMContentLoaded",e),r.disconnect(),this.childrenConnectedCallback()},r=new MutationObserver(()=>{var n;((n=this.lastChild)==null?void 0:n.nodeType)===Node.COMMENT_NODE&&this.lastChild.nodeValue==="astro:end"&&(this.lastChild.remove(),e())});r.observe(this,{childList:!0}),document.addEventListener("DOMContentLoaded",e)}}async childrenConnectedCallback(){let e=this.getAttribute("before-hydration-url");e&&await import(e),this.start()}getRetryImportUrl(e){let r=new URL(e,document.baseURI);return r.searchParams.set("astro-retry",Date.now().toString()),r.toString()}async importWithRetry(e){try{return await import(e)}catch(r){return await new Promise(n=>setTimeout(n,1e3)),import(this.getRetryImportUrl(e))}}handleHydrationError(e){let r=this.getAttribute("component-url"),n=new CustomEvent("astro:hydration-error",{cancelable:!0,bubbles:!0,composed:!0,detail:{error:e,componentUrl:r}});this.dispatchEvent(n)&&console.error(`[astro-island] Error hydrating ${r}`,e)}async start(){let e=JSON.parse(this.getAttribute("opts")),r=this.getAttribute("client");if(Astro[r]===void 0){window.addEventListener(`astro:${r}`,()=>this.start(),{once:!0});return}try{await Astro[r](async()=>{let n=this.getAttribute("renderer-url");try{let[d,{default:u}]=await Promise.all([this.importWithRetry(this.getAttribute("component-url")),n?this.importWithRetry(n):Promise.resolve({default:()=>()=>{}})]),h=this.getAttribute("component-export")||"default";if(h.includes(".")){this.Component=d;for(let m of h.split(".")){if(E.has(m)||!this.Component||typeof this.Component!="object"&&typeof this.Component!="function"||!Object.hasOwn(this.Component,m))throw new Error(`Invalid component export path: ${h}`);this.Component=this.Component[m]}}else{if(E.has(h))throw new Error(`Invalid component export path: ${h}`);this.Component=d[h]}return this.hydrator=u,this.hydrate}catch(d){return this.handleHydrationError(d),()=>{}}},e,this)}catch(n){this.handleHydrationError(n)}}attributeChangedCallback(){this.hydrate()}}l(f,"observedAttributes",["props"]),customElements.get("astro-island")||customElements.define("astro-island",f)}})();</script><astro-island uid="Z1yyFP6" component-url="/_astro/SiteSearch.C_tLKfMY.js" component-export="default" renderer-url="/_astro/client.svelte.ftY2z8or.js" props="{&quot;base&quot;:[0,&quot;/&quot;]}" ssr client="idle" opts="{&quot;name&quot;:&quot;SiteSearch&quot;,&quot;value&quot;:true}" await-children><!--[--><div class="relative"><input value="" type="search" placeholder="BRAF V600E…   Ctrl K" aria-label="Search a gene or variant" class="w-full rounded border border-slate-300 px-2 py-1.5 text-sm"/> <!--[-1--><!--]--></div><!--]--><!--astro:end--></astro-island>
-        </div>
-        <nav class="flex flex-col gap-1">
-          <a href="/" class="rounded px-2 py-2 text-sm text-slate-600 hover:bg-slate-100 hover:text-slate-900">
-                Home
-              </a><a href="/genes" class="rounded px-2 py-2 text-sm text-slate-600 hover:bg-slate-100 hover:text-slate-900">
-                Genes
-              </a><a href="/stats" class="rounded px-2 py-2 text-sm text-slate-600 hover:bg-slate-100 hover:text-slate-900">
-                Stats
-              </a><a href="/docs" class="rounded px-2 py-2 text-sm text-slate-600 hover:bg-slate-100 hover:text-slate-900">
-                Docs
-              </a>
-        </nav>
+    <main class="mx-auto flex max-w-[1440px] min-w-0 flex-col px-4 py-8 sm:px-8 lg:px-14">
+      <h1 class="mb-6 font-display text-3xl font-semibold tracking-tight sm:text-4xl">Vocabulary</h1>
+      <div class="min-w-0 flex-1">
         
-      </aside>
-      <main class="flex min-w-0 flex-1 flex-col p-4 sm:p-6 lg:p-8">
-        <h1 class="mb-4 text-xl font-semibold sm:mb-6 sm:text-2xl">Vocabulary</h1>
-        <div class="flex-1">
-          
   <div class="flex flex-col gap-6 lg:flex-row lg:gap-8">
     <nav class="text-sm lg:w-48 lg:shrink-0">
       <ul class="flex flex-wrap gap-1 lg:block lg:space-y-1">
         <li>
+              <a href="/docs/overview" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Overview
+              </a>
+            </li><li>
+              <a href="/docs/step1-input" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Step 1 — Input
+              </a>
+            </li><li>
+              <a href="/docs/step2-annotate" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Step 2 — Annotate
+              </a>
+            </li><li>
               <a href="/docs/vocabulary" class="block rounded px-2 py-1 bg-slate-100 font-medium">
                 Vocabulary
               </a>
             </li><li>
               <a href="/docs/agreement" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
                 Agreement
+              </a>
+            </li><li>
+              <a href="/docs/storage" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Storage
+              </a>
+            </li><li>
+              <a href="/docs/cli-reference" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                CLI reference
+              </a>
+            </li><li>
+              <a href="/docs/project-layout" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Project layout
+              </a>
+            </li><li>
+              <a href="/docs/site-architecture" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                This site&#39;s architecture
+              </a>
+            </li><li>
+              <a href="/docs/stats-metrics" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Stats page metrics
+              </a>
+            </li><li>
+              <a href="/docs/api" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Public API
               </a>
             </li>
       </ul>
@@ -91,7 +108,7 @@ values are written <code>"&#x3C;slot>: &#x3C;value>"</code> as a flat list of st
 reason worth knowing: the natural encoding — one object type per label, each with its own slot enum
 — needs <code>oneOf</code> with a discriminator, which structured-output modes reject. The flat form is the
 largest common denominator, and it lets a label declare two slots without a second field
-(<code>Altered binding specificity</code> takes <code>from:</code> and <code>to:</code>).</p>
+(<code>Change of localization</code> takes <code>from:</code> and <code>to:</code>).</p>
 <p>Detail belongs in a step’s free-text <code>note</code> and in <code>target</code>, never in the vocabulary. <code>target</code> names
 the one partner or residue the step concerns — <code>TIPRL1</code>, <code>H3K36me2</code> — and is what distinguishes two
 steps carrying the same label and the same slot value.</p>
@@ -99,15 +116,15 @@ steps carrying the same label and the same slot value.</p>
 substrate no longer phosphorylated, a pathway whose output drops — is not a step.</p>
 <h2 id="one-step-per-partner">One step per partner</h2>
 <p>A step is one event on one partner. A variant that strengthens binding to three proteins carries
-three <code>Increase binding affinity</code> steps, each with its own target, evidence and quantity; <code>BRAF V600E</code>, active without activation-loop phosphorylation and without Ras recruitment, carries two
-<code>Loss of regulatory dependence</code> steps. The validator rejects a slot carrying two values, because a
+three <code>Increase of binding affinity</code> steps, each with its own target, evidence and quantity; <code>BRAF V600E</code>, active without activation-loop phosphorylation and without Ras recruitment, carries two
+<code>Loss of dependence on activating regulation</code> steps. The validator rejects a slot carrying two values, because a
 step bundling several partners cannot say how much of the effect falls on any one of them.</p>
-<p>A <em>Loss</em> label — <code>Loss of binding affinity</code>, <code>Loss of an activity</code> — is used only when the source
+<p>A <em>Loss</em> label — <code>Loss of an interaction partner</code>, <code>Loss of an activity</code> — is used only when the source
 reports the interaction or the activity absent, or below its assay’s detection limit. Anything
 weaker is a <em>Decrease</em>.</p>
-<p>A self-contact of defined stoichiometry — a dimer, a tetramer — is a binding label <code>with: self</code>.
-The higher-order assembly labels are for assemblies of indefinite stoichiometry: condensates,
-fibrils, aggregates, filaments.</p>
+<p>The macromolecular assembly labels are for assemblies of indefinite stoichiometry: condensates,
+fibrils, aggregates, filaments. A complex of defined stoichiometry that changes size, a dimer
+becoming a tetramer, is a <code>Change of protein oligomerization state</code>.</p>
 <h2 id="quantities">Quantities</h2>
 <p>A label says <em>what</em> changes; a step may also say <em>by how much</em>. The <code>quantity</code> is optional — most
 sources give a direction without a figure — and when present it carries its own source and a
@@ -146,12 +163,11 @@ verbatim quote of the figure:</p>
 
 
 <table><thead><tr><th>Field</th><th>Meaning</th></tr></thead><tbody><tr><td><code>measure</code></td><td>What was measured: <code>Kd</code>, <code>kcat/Km</code>, <code>half-life</code>, <code>ΔΔG of unfolding</code>…</td></tr><tr><td><code>comparator</code></td><td><code>=</code>, <code>~</code>, <code>&#x3C;</code>, <code>></code> — <code>=</code> reported, <code>~</code> approximate, <code>&#x3C;</code> / <code>></code> a bound such as a detection limit</td></tr><tr><td><code>value</code>, <code>unit</code></td><td>The mutant’s value as reported, or the reported difference for a ΔΔG or a ΔTm</td></tr><tr><td><code>fold_change</code></td><td>Mutant ÷ wild-type of <code>measure</code> <strong>as the source reports it, never inverted</strong></td></tr><tr><td><code>raw</code></td><td>The figure as the source phrases it, e.g. <code>~10-fold tighter</code></td></tr><tr><td><code>source</code>, <code>quote</code></td><td>Where the figure comes from, and the sentence that carries it</td></tr></tbody></table>
-<p><code>fold_change</code> is not oriented along the label: a Kd ten times higher is <code>10</code> on a <code>Decrease binding affinity</code> step. The label gives the direction and the number stays the source’s, so no model is
+<p><code>fold_change</code> is not oriented along the label: a Kd ten times higher is <code>10</code> on a <code>Decrease of binding affinity</code> step. The label gives the direction and the number stays the source’s, so no model is
 ever asked to invert a figure. It is left null for a difference (ΔΔG, ΔTm) and where the wild type
 has no value to divide by.</p>
-<p>Each label below lists what its quantity usually measures. Two take none: <code>Interactome rewiring</code>,
-whose figures live on the binding steps it follows from, and <code>Loss of PTM site</code>, which removes the
-residue outright.</p>
+<p>Every label may carry a quantity. The vocabulary does not say what that quantity usually measures:
+the source decides.</p>
 <h2 id="glyphs">Glyphs</h2>
 <p>Each label carries a hand-drawn schematic, shown on every step card and listed under “Label glyphs”
 on the Genes page. A per-variant drawing cannot be produced automatically in a way worth trusting —
@@ -171,7 +187,7 @@ measures the coverage of this vocabulary.</p>
       <div class="not-prose my-8">
   <h2 class="mb-2 text-xl font-semibold text-slate-900">The full vocabulary</h2>
   <p class="mb-4 text-sm text-slate-600">
-    27 labels in 5 families. A step carries one label, exactly one
+    34 labels in 9 families. A step carries one label, exactly one
     value for each slot that label declares, and — when a source reports one — a quantity.
   </p>
 
@@ -187,63 +203,122 @@ measures the coverage of this vocabulary.</p>
       </thead>
       <tbody>
         <tr class="align-top border-t-2 border-slate-200">
-                  <td rowspan="7" class="border-r border-slate-100 px-3 py-2 align-top">
+                  <td rowspan="8" class="border-r border-slate-100 px-3 py-2 align-top">
                       <span class="flex items-center gap-1.5 whitespace-nowrap text-xs font-medium text-slate-700">
-                        <span class="inline-block h-2 w-2 shrink-0 rounded-full bg-indigo-500"></span>
-                        Interactions
+                        <span class="inline-block h-3 w-3 shrink-0 rounded-[3px] bg-[#0072B2]"></span>
+                        Binding and Interactions
                       </span>
                     </td>
 
-                  <td rowspan="1" class="px-3 py-2">
-                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-indigo-50 text-indigo-800 ring-indigo-200">
+                  <td rowspan="2" class="px-3 py-2">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#E6F0F8] text-ink ring-[#0072B2]/50">
+                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="12" cy="12" r="5.5"/>
+  <circle cx="32" cy="12" r="5.5" stroke-dasharray="2 2"/>
+  <path d="M17.5 12 h9"/>
+  <path d="M32 4.5 v-2 M38 7 l1.6-1.6" stroke-width="1"/>
+</svg>
+</span>
+                        Gain of an interaction partner
+                      </span>
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">Creates a new intermolecular interaction with a partner the wild-type protein does not bind. `origin` specifies whether the partner is from the host organism or not (e.g. a drug).</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
+                      </p>
+                    </td>
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">with</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">self protein</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">other protein</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">peptide</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">nucleotide</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">substrate</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">DNA</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">RNA</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">membrane</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">metal ion</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">other ligand</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top">
+                  
+
+                  
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">origin</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">endogenous</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">exogenous</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top border-t border-slate-100">
+                  
+
+                  <td rowspan="2" class="px-3 py-2">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#E6F0F8] text-ink ring-[#0072B2]/50">
                         <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
   <circle cx="12" cy="12" r="5.5"/>
   <circle cx="32" cy="12" r="5.5"/>
   <path d="M17.5 12 h9" stroke-width="2.6"/>
 </svg>
 </span>
-                        Increase binding affinity
+                        Increase of binding affinity
                       </span>
-                      <p class="mt-1 max-w-xs text-xs text-slate-600">Strengthens an interaction the wild-type protein already makes.</p>
-                      <p class="mt-1 max-w-xs text-[11px] text-violet-800">
-                        quantity: Kd; Ki; kon/koff; competition IC50; relative BRET or pulldown signal
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">Strengthens an intermolecular interaction the wild-type protein already makes. `origin` specifies whether the partner is from the host organism or not (e.g. a drug).</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
                       </p>
                     </td>
 
-                  <td class="whitespace-nowrap px-3 py-2 font-mono text-xs text-slate-500">with:</td>
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">with</td>
                   <td class="px-3 py-2">
                     <span class="flex flex-wrap gap-1">
-                      <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">protein</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">self</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">ligand</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">nucleotide</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">substrate</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">DNA</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">RNA</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">membrane</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">metal ion</span>
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">self protein</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">other protein</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">peptide</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">nucleotide</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">substrate</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">DNA</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">RNA</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">membrane</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">metal ion</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">other ligand</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top">
+                  
+
+                  
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">origin</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">endogenous</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">exogenous</span>
                     </span>
                   </td>
                 </tr><tr class="align-top border-t border-slate-100">
                   
 
-                  <td rowspan="1" class="px-3 py-2">
-                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-indigo-50 text-indigo-800 ring-indigo-200">
+                  <td rowspan="2" class="px-3 py-2">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#E6F0F8] text-ink ring-[#0072B2]/50">
                         <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
   <circle cx="22" cy="12" r="5.5"/>
 </svg>
 </span>
-                        Decrease binding affinity
+                        Decrease of binding affinity
                       </span>
-                      <p class="mt-1 max-w-xs text-xs text-slate-600">Weakens an interaction the wild-type protein makes, without abolishing it.</p>
-                      <p class="mt-1 max-w-xs text-[11px] text-violet-800">
-                        quantity: Kd; Ki; kon/koff; competition IC50; relative BRET or pulldown signal
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">Weakens an intermolecular interaction the wild-type protein already makes. `origin` specifies whether the partner is from the host organism or not (e.g. a drug).</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
                       </p>
                     </td>
 
-                  <td class="whitespace-nowrap px-3 py-2 font-mono text-xs text-slate-500">with:</td>
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">with</td>
                   <td class="px-3 py-2">
                     <span class="flex flex-wrap gap-1">
-                      <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">protein</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">self</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">ligand</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">nucleotide</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">substrate</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">DNA</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">RNA</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">membrane</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">metal ion</span>
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">self protein</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">other protein</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">peptide</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">nucleotide</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">substrate</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">DNA</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">RNA</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">membrane</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">metal ion</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">other ligand</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top">
+                  
+
+                  
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">origin</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">endogenous</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">exogenous</span>
                     </span>
                   </td>
                 </tr><tr class="align-top border-t border-slate-100">
                   
 
-                  <td rowspan="1" class="px-3 py-2">
-                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-indigo-50 text-indigo-800 ring-indigo-200">
+                  <td rowspan="2" class="px-3 py-2">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#E6F0F8] text-ink ring-[#0072B2]/50">
                         <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
   <circle cx="10" cy="12" r="5.5"/>
   <circle cx="34" cy="12" r="5.5"/>
@@ -252,44 +327,18 @@ measures the coverage of this vocabulary.</p>
   <path d="M22 8 l0 8" stroke-dasharray="2 2"/>
 </svg>
 </span>
-                        Loss of binding affinity
+                        Loss of an interaction partner
                       </span>
-                      <p class="mt-1 max-w-xs text-xs text-slate-600">Abolishes an existing contact: the source reports the interaction absent or below the detection limit of its assay. A weaker interaction is a decrease, not a loss.</p>
-                      <p class="mt-1 max-w-xs text-[11px] text-violet-800">
-                        quantity: detection limit of the binding assay
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">Abolishes an existing intermolecular interaction (the interaction is absent or below the detection limit of the assay). `origin` specifies whether the partner is from the host organism or not (e.g. a drug).</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
                       </p>
                     </td>
 
-                  <td class="whitespace-nowrap px-3 py-2 font-mono text-xs text-slate-500">with:</td>
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">with</td>
                   <td class="px-3 py-2">
                     <span class="flex flex-wrap gap-1">
-                      <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">protein</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">self</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">ligand</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">nucleotide</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">substrate</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">DNA</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">RNA</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">membrane</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">metal ion</span>
-                    </span>
-                  </td>
-                </tr><tr class="align-top border-t border-slate-100">
-                  
-
-                  <td rowspan="2" class="px-3 py-2">
-                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-indigo-50 text-indigo-800 ring-indigo-200">
-                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-  <circle cx="11" cy="12" r="5.5"/>
-  <path d="M17 9 h8 l-2.5-2.5 M17 15 h8 l-2.5 2.5"/>
-  <circle cx="33" cy="7" r="3.5"/>
-  <circle cx="33" cy="18" r="3.5" stroke-dasharray="2 2"/>
-</svg>
-</span>
-                        Altered binding specificity
-                      </span>
-                      <p class="mt-1 max-w-xs text-xs text-slate-600">The site still binds, but what it accepts changes. Both ends are recorded: what is no longer recognised, and what is now.</p>
-                      <p class="mt-1 max-w-xs text-[11px] text-violet-800">
-                        quantity: preference ratio between the new and the former partner
-                      </p>
-                    </td>
-
-                  <td class="whitespace-nowrap px-3 py-2 font-mono text-xs text-slate-500">from:</td>
-                  <td class="px-3 py-2">
-                    <span class="flex flex-wrap gap-1">
-                      <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">cognate ligand</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">cognate substrate</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">cognate protein</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">cognate DNA</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">cognate RNA</span>
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">self protein</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">other protein</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">peptide</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">nucleotide</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">substrate</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">DNA</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">RNA</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">membrane</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">metal ion</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">other ligand</span>
                     </span>
                   </td>
                 </tr><tr class="align-top">
@@ -297,297 +346,45 @@ measures the coverage of this vocabulary.</p>
 
                   
 
-                  <td class="whitespace-nowrap px-3 py-2 font-mono text-xs text-slate-500">to:</td>
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">origin</td>
                   <td class="px-3 py-2">
                     <span class="flex flex-wrap gap-1">
-                      <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">non-cognate ligand</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">antagonist</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">non-cognate substrate</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">non-cognate protein</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">non-cognate DNA</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">non-cognate RNA</span>
-                    </span>
-                  </td>
-                </tr><tr class="align-top border-t border-slate-100">
-                  
-
-                  <td rowspan="1" class="px-3 py-2">
-                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-indigo-50 text-indigo-800 ring-indigo-200">
-                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-  <circle cx="12" cy="12" r="5.5"/>
-  <circle cx="32" cy="12" r="5.5" stroke-dasharray="2 2"/>
-  <path d="M17.5 12 h9"/>
-  <path d="M32 4.5 v-2 M38 7 l1.6-1.6" stroke-width="1"/>
-</svg>
-</span>
-                        New binding interface
-                      </span>
-                      <p class="mt-1 max-w-xs text-xs text-slate-600">Creates an interface for a partner the wild-type protein does not bind at all.</p>
-                      <p class="mt-1 max-w-xs text-[11px] text-violet-800">
-                        quantity: Kd of the new complex
-                      </p>
-                    </td>
-
-                  <td class="whitespace-nowrap px-3 py-2 font-mono text-xs text-slate-500">with:</td>
-                  <td class="px-3 py-2">
-                    <span class="flex flex-wrap gap-1">
-                      <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">protein</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">self</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">ligand</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">DNA</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">RNA</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">membrane</span>
-                    </span>
-                  </td>
-                </tr><tr class="align-top border-t border-slate-100">
-                  
-
-                  <td rowspan="1" class="px-3 py-2">
-                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-indigo-50 text-indigo-800 ring-indigo-200">
-                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-  <circle cx="22" cy="12" r="5.5"/>
-  <path d="M22 6.5 V2 M27.5 12 h5"/>
-  <path d="M16.5 12 h-5 M22 17.5 V22" stroke-dasharray="2 2"/>
-  <path d="M26 8 l4-4"/>
-</svg>
-</span>
-                        Interactome rewiring
-                      </span>
-                      <p class="mt-1 max-w-xs text-xs text-slate-600">The set of partners changes as a whole. A consequence of several binding steps, which carry the quantities; this step carries none.</p>
-                      <p class="mt-1 max-w-xs text-[11px] text-violet-800">
-                        no quantity
-                      </p>
-                    </td>
-
-                  <td class="whitespace-nowrap px-3 py-2 font-mono text-xs text-slate-500">toward:</td>
-                  <td class="px-3 py-2">
-                    <span class="flex flex-wrap gap-1">
-                      <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">gained partners</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">lost partners</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">shifted target set</span>
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">endogenous</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">exogenous</span>
                     </span>
                   </td>
                 </tr><tr class="align-top border-t-2 border-slate-200">
-                  <td rowspan="7" class="border-r border-slate-100 px-3 py-2 align-top">
+                  <td rowspan="5" class="border-r border-slate-100 px-3 py-2 align-top">
                       <span class="flex items-center gap-1.5 whitespace-nowrap text-xs font-medium text-slate-700">
-                        <span class="inline-block h-2 w-2 shrink-0 rounded-full bg-teal-500"></span>
-                        Conformation and regulation
+                        <span class="inline-block h-3 w-3 shrink-0 rounded-[3px] bg-[#56B4E9]"></span>
+                        Oligomerization and Assembly
                       </span>
                     </td>
 
                   <td rowspan="1" class="px-3 py-2">
-                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-teal-50 text-teal-800 ring-teal-200">
-                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-  <path d="M8 6 h12 a4 4 0 0 1 0 12 h-12 z"/>
-  <path d="M26 6 l8-3 M26 18 l8 3" stroke-dasharray="2 2"/>
-</svg>
-</span>
-                        Loss of autoinhibition
-                      </span>
-                      <p class="mt-1 max-w-xs text-xs text-slate-600">Frees a functional module from a restraint carried by the protein itself or by a bound regulator.</p>
-                      <p class="mt-1 max-w-xs text-[11px] text-violet-800">
-                        quantity: conformational biosensor signal (FRET)
-                      </p>
-                    </td>
-
-                  <td class="whitespace-nowrap px-3 py-2 font-mono text-xs text-slate-500">of:</td>
-                  <td class="px-3 py-2">
-                    <span class="flex flex-wrap gap-1">
-                      <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">intramolecular contact</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">autoinhibitory segment</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">regulatory subunit</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">pseudosubstrate</span>
-                    </span>
-                  </td>
-                </tr><tr class="align-top border-t border-slate-100">
-                  
-
-                  <td rowspan="1" class="px-3 py-2">
-                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-teal-50 text-teal-800 ring-teal-200">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#E9F5FC] text-ink ring-[#56B4E9]/60">
                         <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
   <circle cx="22" cy="12" r="5.5"/>
 </svg>
 </span>
-                        Gain of autoinhibition
+                        Change of protein oligomerization state
                       </span>
-                      <p class="mt-1 max-w-xs text-xs text-slate-600">Locks a functional module under a restraint the wild-type protein does not impose, or tightens one it does.</p>
-                      <p class="mt-1 max-w-xs text-[11px] text-violet-800">
-                        quantity: conformational biosensor signal (FRET)
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">The mutant protein adopts a different oligomerization state than the wild-type protein.</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
                       </p>
                     </td>
 
-                  <td class="whitespace-nowrap px-3 py-2 font-mono text-xs text-slate-500">of:</td>
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">into</td>
                   <td class="px-3 py-2">
                     <span class="flex flex-wrap gap-1">
-                      <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">intramolecular contact</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">autoinhibitory segment</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">regulatory subunit</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">pseudosubstrate</span>
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">higher-order homo-oligomer</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">lower-order homo-oligomer</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">higher-order hetero-oligomer</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">lower-order hetero-oligomer</span>
                     </span>
                   </td>
                 </tr><tr class="align-top border-t border-slate-100">
                   
 
                   <td rowspan="1" class="px-3 py-2">
-                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-teal-50 text-teal-800 ring-teal-200">
-                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-  <path d="M4 8 h9 v8 h-9 z"/>
-  <path d="M17 9.5 h10 l-3-2.5 M27 14.5 h-10 l3 2.5"/>
-  <circle cx="36" cy="12" r="5.5"/>
-</svg>
-</span>
-                        Conformational equilibrium shift
-                      </span>
-                      <p class="mt-1 max-w-xs text-xs text-slate-600">Shifts the population of conformers toward another state than the wild-type protein favours.</p>
-                      <p class="mt-1 max-w-xs text-[11px] text-violet-800">
-                        quantity: equilibrium constant; fraction in the active state; ΔG between states
-                      </p>
-                    </td>
-
-                  <td class="whitespace-nowrap px-3 py-2 font-mono text-xs text-slate-500">toward:</td>
-                  <td class="px-3 py-2">
-                    <span class="flex flex-wrap gap-1">
-                      <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">active state</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">inactive state</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">open state</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">closed state</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">high-affinity state</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">low-affinity state</span>
-                    </span>
-                  </td>
-                </tr><tr class="align-top border-t border-slate-100">
-                  
-
-                  <td rowspan="1" class="px-3 py-2">
-                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-teal-50 text-teal-800 ring-teal-200">
-                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-  <path d="M4 12 h9" stroke-dasharray="2 2"/>
-  <path d="M6.5 9 l4 6 M10.5 9 l-4 6" stroke-width="1.1"/>
-  <circle cx="24" cy="12" r="5.5"/>
-  <path d="M30 12 h10 l-3-3 M40 12 l-3 3"/>
-</svg>
-</span>
-                        Loss of regulatory dependence
-                      </span>
-                      <p class="mt-1 max-w-xs text-xs text-slate-600">The protein performs its activity without the input that normally gates it: it is active when the input is absent.</p>
-                      <p class="mt-1 max-w-xs text-[11px] text-violet-800">
-                        quantity: activity without the input, as a share of the stimulated maximum; EC50 shift
-                      </p>
-                    </td>
-
-                  <td class="whitespace-nowrap px-3 py-2 font-mono text-xs text-slate-500">independent of:</td>
-                  <td class="px-3 py-2">
-                    <span class="flex flex-wrap gap-1">
-                      <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">ligand</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">upstream kinase</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">upstream GTPase</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">cofactor</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">nucleotide</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">voltage</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">GEF/GAP</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">membrane recruitment</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">allosteric inhibitor</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">allosteric activator</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">proteolytic activation</span>
-                    </span>
-                  </td>
-                </tr><tr class="align-top border-t border-slate-100">
-                  
-
-                  <td rowspan="1" class="px-3 py-2">
-                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-teal-50 text-teal-800 ring-teal-200">
-                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-  <circle cx="22" cy="12" r="5.5"/>
-</svg>
-</span>
-                        Gain of regulatory dependence
-                      </span>
-                      <p class="mt-1 max-w-xs text-xs text-slate-600">The protein now requires an input that does not gate the wild-type protein, and is idle whenever that input is absent.</p>
-                      <p class="mt-1 max-w-xs text-[11px] text-violet-800">
-                        quantity: activity without the input, as a share of the stimulated maximum; EC50 shift
-                      </p>
-                    </td>
-
-                  <td class="whitespace-nowrap px-3 py-2 font-mono text-xs text-slate-500">dependent on:</td>
-                  <td class="px-3 py-2">
-                    <span class="flex flex-wrap gap-1">
-                      <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">ligand</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">upstream kinase</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">upstream GTPase</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">cofactor</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">nucleotide</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">voltage</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">GEF/GAP</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">membrane recruitment</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">allosteric activator</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">proteolytic activation</span>
-                    </span>
-                  </td>
-                </tr><tr class="align-top border-t border-slate-100">
-                  
-
-                  <td rowspan="1" class="px-3 py-2">
-                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-teal-50 text-teal-800 ring-teal-200">
-                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-  <circle cx="22" cy="12" r="5.5"/>
-</svg>
-</span>
-                        Folding destabilization
-                      </span>
-                      <p class="mt-1 max-w-xs text-xs text-slate-600">Lowers the stability of the folded state.</p>
-                      <p class="mt-1 max-w-xs text-[11px] text-violet-800">
-                        quantity: ΔΔG of unfolding; ΔTm
-                      </p>
-                    </td>
-
-                  <td class="whitespace-nowrap px-3 py-2 font-mono text-xs text-slate-500">of:</td>
-                  <td class="px-3 py-2">
-                    <span class="flex flex-wrap gap-1">
-                      <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">the whole protein</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">a domain</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">an interface</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">a local element</span>
-                    </span>
-                  </td>
-                </tr><tr class="align-top border-t border-slate-100">
-                  
-
-                  <td rowspan="1" class="px-3 py-2">
-                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-teal-50 text-teal-800 ring-teal-200">
-                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-  <circle cx="22" cy="12" r="5.5"/>
-</svg>
-</span>
-                        Folding stabilization
-                      </span>
-                      <p class="mt-1 max-w-xs text-xs text-slate-600">Raises the stability of the folded state.</p>
-                      <p class="mt-1 max-w-xs text-[11px] text-violet-800">
-                        quantity: ΔΔG of unfolding; ΔTm
-                      </p>
-                    </td>
-
-                  <td class="whitespace-nowrap px-3 py-2 font-mono text-xs text-slate-500">of:</td>
-                  <td class="px-3 py-2">
-                    <span class="flex flex-wrap gap-1">
-                      <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">the whole protein</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">a domain</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">an interface</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">a local element</span>
-                    </span>
-                  </td>
-                </tr><tr class="align-top border-t-2 border-slate-200">
-                  <td rowspan="4" class="border-r border-slate-100 px-3 py-2 align-top">
-                      <span class="flex items-center gap-1.5 whitespace-nowrap text-xs font-medium text-slate-700">
-                        <span class="inline-block h-2 w-2 shrink-0 rounded-full bg-fuchsia-500"></span>
-                        Chemistry and assembly
-                      </span>
-                    </td>
-
-                  <td rowspan="1" class="px-3 py-2">
-                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-fuchsia-50 text-fuchsia-800 ring-fuchsia-200">
-                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-  <circle cx="16" cy="12" r="5.5"/>
-  <circle cx="30" cy="7" r="3.5"/>
-  <path d="M20 9 l6.5 -1.5"/>
-  <path d="M28.6 7 h2.8 M30 5.6 v2.8" stroke-width="1"/>
-</svg>
-</span>
-                        Gain of PTM site
-                      </span>
-                      <p class="mt-1 max-w-xs text-xs text-slate-600">Creates a residue that becomes a substrate for a modifying enzyme.</p>
-                      <p class="mt-1 max-w-xs text-[11px] text-violet-800">
-                        quantity: modification stoichiometry or signal
-                      </p>
-                    </td>
-
-                  <td class="whitespace-nowrap px-3 py-2 font-mono text-xs text-slate-500">of:</td>
-                  <td class="px-3 py-2">
-                    <span class="flex flex-wrap gap-1">
-                      <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">phosphorylation</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">glycosylation</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">ubiquitination</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">acetylation</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">methylation</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">lipidation</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">proteolytic cleavage</span>
-                    </span>
-                  </td>
-                </tr><tr class="align-top border-t border-slate-100">
-                  
-
-                  <td rowspan="1" class="px-3 py-2">
-                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-fuchsia-50 text-fuchsia-800 ring-fuchsia-200">
-                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-  <circle cx="16" cy="12" r="5.5"/>
-  <circle cx="30" cy="7" r="3.5" stroke-dasharray="2 2"/>
-  <path d="M20 9 l6.5 -1.5" stroke-dasharray="2 2"/>
-</svg>
-</span>
-                        Loss of PTM site
-                      </span>
-                      <p class="mt-1 max-w-xs text-xs text-slate-600">Removes a regulatory modification the wild-type sequence carries.</p>
-                      <p class="mt-1 max-w-xs text-[11px] text-violet-800">
-                        no quantity
-                      </p>
-                    </td>
-
-                  <td class="whitespace-nowrap px-3 py-2 font-mono text-xs text-slate-500">of:</td>
-                  <td class="px-3 py-2">
-                    <span class="flex flex-wrap gap-1">
-                      <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">phosphorylation</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">glycosylation</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">ubiquitination</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">acetylation</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">methylation</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">lipidation</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">proteolytic cleavage</span>
-                    </span>
-                  </td>
-                </tr><tr class="align-top border-t border-slate-100">
-                  
-
-                  <td rowspan="1" class="px-3 py-2">
-                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-fuchsia-50 text-fuchsia-800 ring-fuchsia-200">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#E9F5FC] text-ink ring-[#56B4E9]/60">
                         <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
   <circle cx="9" cy="12" r="4"/>
   <circle cx="18" cy="8" r="4"/>
@@ -596,79 +393,371 @@ measures the coverage of this vocabulary.</p>
   <circle cx="37" cy="8" r="4"/>
 </svg>
 </span>
-                        Gain of higher-order assembly
+                        Gain of macromolecular assembly
                       </span>
-                      <p class="mt-1 max-w-xs text-xs text-slate-600">The protein forms an assembly of indefinite stoichiometry the wild-type protein does not form, or forms more of it.</p>
-                      <p class="mt-1 max-w-xs text-[11px] text-violet-800">
-                        quantity: fraction assembled; saturation concentration
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">The mutant protein forms a macromolecular assembly that the wild-type protein does not form.</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
                       </p>
                     </td>
 
-                  <td class="whitespace-nowrap px-3 py-2 font-mono text-xs text-slate-500">into:</td>
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">into</td>
                   <td class="px-3 py-2">
                     <span class="flex flex-wrap gap-1">
-                      <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">condensate</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">amyloid fibril</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">amorphous aggregate</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">filament</span>
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">condensate</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">amyloid fibril</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">amorphous aggregate</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">filament</span>
                     </span>
                   </td>
                 </tr><tr class="align-top border-t border-slate-100">
                   
 
                   <td rowspan="1" class="px-3 py-2">
-                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-fuchsia-50 text-fuchsia-800 ring-fuchsia-200">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#E9F5FC] text-ink ring-[#56B4E9]/60">
                         <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
   <circle cx="22" cy="12" r="5.5"/>
 </svg>
 </span>
-                        Loss of higher-order assembly
+                        Increase of macromolecular assembly
                       </span>
-                      <p class="mt-1 max-w-xs text-xs text-slate-600">Prevents an assembly of indefinite stoichiometry the wild-type protein forms.</p>
-                      <p class="mt-1 max-w-xs text-[11px] text-violet-800">
-                        quantity: fraction assembled; saturation concentration
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">The mutant protein increases the macromolecular assembly formation with respect to the wild-type, or forms assemblies that persist longer.</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
                       </p>
                     </td>
 
-                  <td class="whitespace-nowrap px-3 py-2 font-mono text-xs text-slate-500">of:</td>
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">into</td>
                   <td class="px-3 py-2">
                     <span class="flex flex-wrap gap-1">
-                      <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">condensate</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">amyloid fibril</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">amorphous aggregate</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">filament</span>
-                    </span>
-                  </td>
-                </tr><tr class="align-top border-t-2 border-slate-200">
-                  <td rowspan="3" class="border-r border-slate-100 px-3 py-2 align-top">
-                      <span class="flex items-center gap-1.5 whitespace-nowrap text-xs font-medium text-slate-700">
-                        <span class="inline-block h-2 w-2 shrink-0 rounded-full bg-amber-500"></span>
-                        Location and amount
-                      </span>
-                    </td>
-
-                  <td rowspan="1" class="px-3 py-2">
-                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-amber-50 text-amber-900 ring-amber-200">
-                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-  <path d="M3 3 v18" />
-  <path d="M41 3 v18" stroke-dasharray="2 2"/>
-  <circle cx="14" cy="12" r="5.5"/>
-  <path d="M21 12 h9 l-3-3 M30 12 l-3 3"/>
-</svg>
-</span>
-                        Change of localization
-                      </span>
-                      <p class="mt-1 max-w-xs text-xs text-slate-600">Changes where the protein resides in the cell.</p>
-                      <p class="mt-1 max-w-xs text-[11px] text-violet-800">
-                        quantity: nuclear/cytoplasmic ratio; fraction at the membrane
-                      </p>
-                    </td>
-
-                  <td class="whitespace-nowrap px-3 py-2 font-mono text-xs text-slate-500">by:</td>
-                  <td class="px-3 py-2">
-                    <span class="flex flex-wrap gap-1">
-                      <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">loss of targeting signal</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">gain of targeting signal</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">membrane recruitment</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">release from anchor</span>
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">condensate</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">amyloid fibril</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">amorphous aggregate</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">filament</span>
                     </span>
                   </td>
                 </tr><tr class="align-top border-t border-slate-100">
                   
 
                   <td rowspan="1" class="px-3 py-2">
-                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-amber-50 text-amber-900 ring-amber-200">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#E9F5FC] text-ink ring-[#56B4E9]/60">
+                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="22" cy="12" r="5.5"/>
+</svg>
+</span>
+                        Decrease of macromolecular assembly
+                      </span>
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">The mutant protein decreases macromolecular assembly formation or forms an assembly that is less persistent.</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
+                      </p>
+                    </td>
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">of</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">condensate</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">amyloid fibril</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">amorphous aggregate</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">filament</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top border-t border-slate-100">
+                  
+
+                  <td rowspan="1" class="px-3 py-2">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#E9F5FC] text-ink ring-[#56B4E9]/60">
+                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="22" cy="12" r="5.5"/>
+</svg>
+</span>
+                        Loss of macromolecular assembly
+                      </span>
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">The mutant protein does not form a macromolecular assembly that the wild-type protein forms.</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
+                      </p>
+                    </td>
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">of</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">condensate</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">amyloid fibril</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">amorphous aggregate</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">filament</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top border-t-2 border-slate-200">
+                  <td rowspan="1" class="border-r border-slate-100 px-3 py-2 align-top">
+                      <span class="flex items-center gap-1.5 whitespace-nowrap text-xs font-medium text-slate-700">
+                        <span class="inline-block h-3 w-3 shrink-0 rounded-[3px] bg-[#009E73]"></span>
+                        Conformational change
+                      </span>
+                    </td>
+
+                  <td rowspan="1" class="px-3 py-2">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#E2F4EE] text-ink ring-[#009E73]/50">
+                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <path d="M4 8 h9 v8 h-9 z"/>
+  <path d="M17 9.5 h10 l-3-2.5 M27 14.5 h-10 l3 2.5"/>
+  <circle cx="36" cy="12" r="5.5"/>
+</svg>
+</span>
+                        Conformational equilibrium shift
+                      </span>
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">Shifts the wild-type population of conformers toward other states.</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
+                      </p>
+                    </td>
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">toward</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">active state</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">inactive state</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">open state</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">closed state</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">high-affinity state</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">low-affinity state</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top border-t-2 border-slate-200">
+                  <td rowspan="10" class="border-r border-slate-100 px-3 py-2 align-top">
+                      <span class="flex items-center gap-1.5 whitespace-nowrap text-xs font-medium text-slate-700">
+                        <span class="inline-block h-3 w-3 shrink-0 rounded-[3px] bg-[#CC79A7]"></span>
+                        Regulation
+                      </span>
+                    </td>
+
+                  <td rowspan="1" class="px-3 py-2">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#F8EBF3] text-ink ring-[#CC79A7]/60">
+                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="22" cy="12" r="5.5"/>
+</svg>
+</span>
+                        Gain of autoinhibition
+                      </span>
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">The mutant protein&#39;s activity is restrained by an intramolecular interaction that the wild-type protein does not form, or forms more weakly. Autoinhibition is a mechanism in which a region of a protein suppresses the protein&#39;s own activity. Inhibition by another molecule is a distinct regulatory step.</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
+                      </p>
+                    </td>
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">through</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">establishment or strengthening of inhibitory intramolecular interactions</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">occlusion of the catalytic site</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">stabilization of the inactive conformation</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top border-t border-slate-100">
+                  
+
+                  <td rowspan="1" class="px-3 py-2">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#F8EBF3] text-ink ring-[#CC79A7]/60">
+                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <path d="M8 6 h12 a4 4 0 0 1 0 12 h-12 z"/>
+  <path d="M26 6 l8-3 M26 18 l8 3" stroke-dasharray="2 2"/>
+</svg>
+</span>
+                        Loss of autoinhibition
+                      </span>
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">A mutation weakens or removes an intramolecular interaction that restrains the activity of the wild-type protein.</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
+                      </p>
+                    </td>
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">through</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">disruption or weakening of inhibitory intramolecular interactions</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">increased accessibility of the catalytic site</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">stabilization of the active conformation</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top border-t border-slate-100">
+                  
+
+                  <td rowspan="2" class="px-3 py-2">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#F8EBF3] text-ink ring-[#CC79A7]/60">
+                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="22" cy="12" r="5.5"/>
+</svg>
+</span>
+                        Gain of dependence on activating regulation
+                      </span>
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">The protein becomes increasingly or newly dependent on an activating input to achieve or maintain its activity. `origin` specifies whether the partner is from the host organism or not (e.g. a drug).</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
+                      </p>
+                    </td>
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">becomes dependent of</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">upstream receptor activation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">phosphorylation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">dephosphorylation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">upstream GTPase binding</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">GEF-mediated nucleotide exchange</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">regulatory protein binding</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">ligand binding</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">small molecule binding</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">nucleotide binding</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">lipid binding</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">cofactor binding</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">membrane recruitment</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">subcellular relocalization</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">dimerization or oligomerization</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">proteolytic cleavage</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">other post-translational modification</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top">
+                  
+
+                  
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">origin</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">endogenous</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">exogenous</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top border-t border-slate-100">
+                  
+
+                  <td rowspan="2" class="px-3 py-2">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#F8EBF3] text-ink ring-[#CC79A7]/60">
+                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <path d="M4 12 h9" stroke-dasharray="2 2"/>
+  <path d="M6.5 9 l4 6 M10.5 9 l-4 6" stroke-width="1.1"/>
+  <circle cx="24" cy="12" r="5.5"/>
+  <path d="M30 12 h10 l-3-3 M40 12 l-3 3"/>
+</svg>
+</span>
+                        Loss of dependence on activating regulation
+                      </span>
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">The protein becomes partially or completely independent of an activating input normally required for its activity. `origin` specifies whether the partner is from the host organism or not (e.g. a drug).</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
+                      </p>
+                    </td>
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">becomes independent of</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">upstream receptor activation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">phosphorylation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">dephosphorylation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">upstream GTPase binding</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">GEF-mediated nucleotide exchange</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">regulatory protein binding</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">ligand binding</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">small molecule binding</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">nucleotide binding</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">lipid binding</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">cofactor binding</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">membrane recruitment</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">subcellular relocalization</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">dimerization or oligomerization</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">proteolytic cleavage</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">other post-translational modification</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top">
+                  
+
+                  
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">origin</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">endogenous</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">exogenous</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top border-t border-slate-100">
+                  
+
+                  <td rowspan="2" class="px-3 py-2">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#F8EBF3] text-ink ring-[#CC79A7]/60">
+                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="22" cy="12" r="5.5"/>
+</svg>
+</span>
+                        Gain of sensitivity to inhibitory regulation
+                      </span>
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">The protein becomes increasingly or newly sensitive to an inhibitory input, resulting in enhanced suppression of its activity in the presence of that input. `origin` specifies whether the partner is from the host organism or not (e.g. a drug).</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
+                      </p>
+                    </td>
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">becomes more sensitive to</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">upstream receptor activation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">phosphorylation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">dephosphorylation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">upstream GTPase binding</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">GEF-mediated nucleotide exchange</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">regulatory protein binding</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">ligand binding</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">small molecule binding</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">nucleotide binding</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">lipid binding</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">cofactor binding</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">membrane recruitment</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">subcellular relocalization</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">dimerization or oligomerization</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">proteolytic cleavage</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">other post-translational modification</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">GAP</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top">
+                  
+
+                  
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">origin</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">endogenous</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">exogenous</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top border-t border-slate-100">
+                  
+
+                  <td rowspan="2" class="px-3 py-2">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#F8EBF3] text-ink ring-[#CC79A7]/60">
+                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="22" cy="12" r="5.5"/>
+</svg>
+</span>
+                        Loss of sensitivity to inhibitory regulation
+                      </span>
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">The protein becomes partially or completely insensitive to an inhibitory input that normally suppresses its activity. `origin` specifies whether the partner is from the host organism or not (e.g. a drug).</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
+                      </p>
+                    </td>
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">becomes less sensitive to</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">upstream receptor activation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">phosphorylation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">dephosphorylation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">upstream GTPase binding</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">GEF-mediated nucleotide exchange</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">regulatory protein binding</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">ligand binding</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">small molecule binding</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">nucleotide binding</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">lipid binding</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">cofactor binding</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">membrane recruitment</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">subcellular relocalization</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">dimerization or oligomerization</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">proteolytic cleavage</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">other post-translational modification</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">GAP</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top">
+                  
+
+                  
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">origin</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">endogenous</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">exogenous</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top border-t-2 border-slate-200">
+                  <td rowspan="2" class="border-r border-slate-100 px-3 py-2 align-top">
+                      <span class="flex items-center gap-1.5 whitespace-nowrap text-xs font-medium text-slate-700">
+                        <span class="inline-block h-3 w-3 shrink-0 rounded-[3px] bg-[#6A4C93]"></span>
+                        Conformational stability
+                      </span>
+                    </td>
+
+                  <td rowspan="1" class="px-3 py-2">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#EEE9F4] text-ink ring-[#6A4C93]/50">
+                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="22" cy="12" r="5.5"/>
+</svg>
+</span>
+                        Increased stability
+                      </span>
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">The protein domain, monomer, or oligomeric complex exhibits increased structural stability compared with the wild type, as evidenced by a lower folding free energy, a higher melting temperature, slower denaturation, or increased stability of the oligomeric assembly. An `obligate oligomer` is a protein complex whose subunits require association for structural stability and/or biological function.</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
+                      </p>
+                    </td>
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">of</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">domain</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">monomer</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">homo-oligomer</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">obligate hetero-oligomer</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top border-t border-slate-100">
+                  
+
+                  <td rowspan="1" class="px-3 py-2">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#EEE9F4] text-ink ring-[#6A4C93]/50">
+                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="22" cy="12" r="5.5"/>
+</svg>
+</span>
+                        Decreased stability
+                      </span>
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">The protein domain, monomer, or oligomeric complex exhibits reduced structural stability compared with the wild type, as evidenced by a higher folding free energy, a lower melting temperature, faster denaturation, or reduced stability of the oligomeric assembly. An `obligate oligomer` is a protein complex whose subunits require association for structural stability and/or biological function.</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
+                      </p>
+                    </td>
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">of</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">domain</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">monomer</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">homo-oligomer</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">obligate hetero-oligomer</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top border-t-2 border-slate-200">
+                  <td rowspan="2" class="border-r border-slate-100 px-3 py-2 align-top">
+                      <span class="flex items-center gap-1.5 whitespace-nowrap text-xs font-medium text-slate-700">
+                        <span class="inline-block h-3 w-3 shrink-0 rounded-[3px] bg-[#E8C547]"></span>
+                        Abundance
+                      </span>
+                    </td>
+
+                  <td rowspan="1" class="px-3 py-2">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#FBF5DD] text-ink ring-[#E8C547]/70">
                         <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
   <circle cx="9" cy="12" r="4"/>
   <circle cx="20" cy="12" r="4"/>
@@ -678,125 +767,239 @@ measures the coverage of this vocabulary.</p>
 </span>
                         Increased protein abundance
                       </span>
-                      <p class="mt-1 max-w-xs text-xs text-slate-600">Raises the steady-state amount of the protein without changing what one molecule does.</p>
-                      <p class="mt-1 max-w-xs text-[11px] text-violet-800">
-                        quantity: half-life; steady-state protein level
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">The abundance of the protein increases relative to the wild type, without necessarily altering, e.g., its intrinsic activity, molecular function, or subcellular localization.</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
                       </p>
                     </td>
 
-                  <td class="whitespace-nowrap px-3 py-2 font-mono text-xs text-slate-500">by:</td>
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">by</td>
                   <td class="px-3 py-2">
                     <span class="flex flex-wrap gap-1">
-                      <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">loss of degron</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">increased stability</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">escape from proteolysis</span>
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">longer half-life</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">increased structural stability</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">increased protein synthesis</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">reduced degradation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">higher proteolytic resistance</span>
                     </span>
                   </td>
                 </tr><tr class="align-top border-t border-slate-100">
                   
 
                   <td rowspan="1" class="px-3 py-2">
-                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-amber-50 text-amber-900 ring-amber-200">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#FBF5DD] text-ink ring-[#E8C547]/70">
                         <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
   <circle cx="22" cy="12" r="5.5"/>
 </svg>
 </span>
                         Decreased protein abundance
                       </span>
-                      <p class="mt-1 max-w-xs text-xs text-slate-600">Lowers the steady-state amount of the protein without changing what one molecule does.</p>
-                      <p class="mt-1 max-w-xs text-[11px] text-violet-800">
-                        quantity: half-life; steady-state protein level
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">The abundance of the protein decreases relative to the wild type, without necessarily altering, e.g., its intrinsic activity, molecular function, or subcellular localization.</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
                       </p>
                     </td>
 
-                  <td class="whitespace-nowrap px-3 py-2 font-mono text-xs text-slate-500">by:</td>
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">by</td>
                   <td class="px-3 py-2">
                     <span class="flex flex-wrap gap-1">
-                      <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">gain of degron</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">decreased stability</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">increased proteolysis</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">impaired maturation</span>
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">shorter half-life</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">decreased structural stability</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">decreased protein synthesis</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">increased degradation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">lower proteolytic resistance</span>
                     </span>
                   </td>
                 </tr><tr class="align-top border-t-2 border-slate-200">
-                  <td rowspan="7" class="border-r border-slate-100 px-3 py-2 align-top">
+                  <td rowspan="2" class="border-r border-slate-100 px-3 py-2 align-top">
                       <span class="flex items-center gap-1.5 whitespace-nowrap text-xs font-medium text-slate-700">
-                        <span class="inline-block h-2 w-2 shrink-0 rounded-full bg-rose-500"></span>
-                        Activity
+                        <span class="inline-block h-3 w-3 shrink-0 rounded-[3px] bg-[#8C564B]"></span>
+                        Localization
                       </span>
                     </td>
 
-                  <td rowspan="1" class="px-3 py-2">
-                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-rose-50 text-rose-800 ring-rose-200">
+                  <td rowspan="2" class="px-3 py-2">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#F2EBE9] text-ink ring-[#8C564B]/50">
                         <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-  <circle cx="12" cy="12" r="5.5"/>
-  <path d="M19 12 h8 l-2.5-2.5 M27 12 l-2.5 2.5"/>
-  <path d="M19 6.5 h8 M19 17.5 h8" stroke-width="1"/>
-  <path d="M34 17 v-10 l-2 2 M34 7 l2 2" stroke-width="1.1"/>
+  <path d="M3 3 v18" />
+  <path d="M41 3 v18" stroke-dasharray="2 2"/>
+  <circle cx="14" cy="12" r="5.5"/>
+  <path d="M21 12 h9 l-3-3 M30 12 l-3 3"/>
 </svg>
 </span>
-                        Increase in intrinsic activity
+                        Change of localization
                       </span>
-                      <p class="mt-1 max-w-xs text-xs text-slate-600">Each mutant molecule performs more of an activity the wild-type protein already has.</p>
-                      <p class="mt-1 max-w-xs text-[11px] text-violet-800">
-                        quantity: kcat; kcat/Km; basal activity; open probability
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">The protein localizes to a different cellular compartment than the wild-type protein. `from` is where the wild-type protein is localized and `to` specifies the new localization of the mutant.</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
                       </p>
                     </td>
 
-                  <td class="whitespace-nowrap px-3 py-2 font-mono text-xs text-slate-500">of:</td>
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">from</td>
                   <td class="px-3 py-2">
                     <span class="flex flex-wrap gap-1">
-                      <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">catalytic</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">channel gating</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">transport</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">transcriptional</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">chromatin</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">effector engagement</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">motor</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">scaffolding</span>
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">nucleus</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">cytoplasm</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">plasma membrane</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">endoplasmic reticulum</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">Golgi apparatus</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">endosome</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">lysosome</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">mitochondria</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">extracellular</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top">
+                  
+
+                  
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">to</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">nucleus</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">cytoplasm</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">plasma membrane</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">endoplasmic reticulum</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">Golgi apparatus</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">endosome</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">lysosome</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">mitochondria</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">extracellular</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top border-t-2 border-slate-200">
+                  <td rowspan="8" class="border-r border-slate-100 px-3 py-2 align-top">
+                      <span class="flex items-center gap-1.5 whitespace-nowrap text-xs font-medium text-slate-700">
+                        <span class="inline-block h-3 w-3 shrink-0 rounded-[3px] bg-[#00838F]"></span>
+                        Post-translational modification (PTM)
+                      </span>
+                    </td>
+
+                  <td rowspan="2" class="px-3 py-2">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#E0F1F2] text-ink ring-[#00838F]/50">
+                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="16" cy="12" r="5.5"/>
+  <circle cx="30" cy="7" r="3.5"/>
+  <path d="M20 9 l6.5 -1.5"/>
+  <path d="M28.6 7 h2.8 M30 5.6 v2.8" stroke-width="1"/>
+</svg>
+</span>
+                        Gain of PTM site
+                      </span>
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">The mutation leads to a new post-translational modification, either on the mutated site or on another site.</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
+                      </p>
+                    </td>
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">of</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">phosphorylation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">glycosylation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">ubiquitination</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">acetylation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">methylation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">lipidation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">proteolytic cleavage</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top">
+                  
+
+                  
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">on</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">mutated site</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">another site</span>
                     </span>
                   </td>
                 </tr><tr class="align-top border-t border-slate-100">
                   
 
-                  <td rowspan="1" class="px-3 py-2">
-                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-rose-50 text-rose-800 ring-rose-200">
-                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-  <circle cx="12" cy="12" r="5.5"/>
-  <path d="M19 12 h8 l-2.5-2.5 M27 12 l-2.5 2.5" stroke-dasharray="2 2"/>
-  <path d="M34 7 v10 l-2-2 M34 17 l2-2" stroke-width="1.1"/>
-</svg>
-</span>
-                        Decrease in intrinsic activity
-                      </span>
-                      <p class="mt-1 max-w-xs text-xs text-slate-600">Each mutant molecule performs less of an activity the wild-type protein already has, without abolishing it.</p>
-                      <p class="mt-1 max-w-xs text-[11px] text-violet-800">
-                        quantity: kcat; kcat/Km; basal activity; open probability
-                      </p>
-                    </td>
-
-                  <td class="whitespace-nowrap px-3 py-2 font-mono text-xs text-slate-500">of:</td>
-                  <td class="px-3 py-2">
-                    <span class="flex flex-wrap gap-1">
-                      <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">catalytic</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">channel gating</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">transport</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">transcriptional</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">chromatin</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">effector engagement</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">motor</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">scaffolding</span>
-                    </span>
-                  </td>
-                </tr><tr class="align-top border-t border-slate-100">
-                  
-
-                  <td rowspan="1" class="px-3 py-2">
-                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-rose-50 text-rose-800 ring-rose-200">
+                  <td rowspan="2" class="px-3 py-2">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#E0F1F2] text-ink ring-[#00838F]/50">
                         <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
   <circle cx="22" cy="12" r="5.5"/>
 </svg>
 </span>
-                        Loss of an activity
+                        Increased PTM
                       </span>
-                      <p class="mt-1 max-w-xs text-xs text-slate-600">The mutant no longer performs an activity the wild-type protein has: the source reports it absent or at background. Reduced activity is a decrease, not a loss.</p>
-                      <p class="mt-1 max-w-xs text-[11px] text-violet-800">
-                        quantity: residual activity, as a share of wild-type
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">The mutation increases the level of post-translational modification, either on the mutated site or on another site.</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
                       </p>
                     </td>
 
-                  <td class="whitespace-nowrap px-3 py-2 font-mono text-xs text-slate-500">of:</td>
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">of</td>
                   <td class="px-3 py-2">
                     <span class="flex flex-wrap gap-1">
-                      <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">catalytic</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">channel gating</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">transport</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">transcriptional</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">chromatin</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">effector engagement</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">motor</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">scaffolding</span>
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">phosphorylation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">glycosylation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">ubiquitination</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">acetylation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">methylation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">lipidation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">proteolytic cleavage</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top">
+                  
+
+                  
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">on</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">mutated site</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">another site</span>
                     </span>
                   </td>
                 </tr><tr class="align-top border-t border-slate-100">
                   
 
-                  <td rowspan="1" class="px-3 py-2">
-                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-rose-50 text-rose-800 ring-rose-200">
+                  <td rowspan="2" class="px-3 py-2">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#E0F1F2] text-ink ring-[#00838F]/50">
+                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="22" cy="12" r="5.5"/>
+</svg>
+</span>
+                        Decreased PTM
+                      </span>
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">The mutation decreases the level of post-translational modification, either on the mutated site or on another site.</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
+                      </p>
+                    </td>
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">of</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">phosphorylation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">glycosylation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">ubiquitination</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">acetylation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">methylation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">lipidation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">proteolytic cleavage</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top">
+                  
+
+                  
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">on</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">mutated site</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">another site</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top border-t border-slate-100">
+                  
+
+                  <td rowspan="2" class="px-3 py-2">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#E0F1F2] text-ink ring-[#00838F]/50">
+                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="16" cy="12" r="5.5"/>
+  <circle cx="30" cy="7" r="3.5" stroke-dasharray="2 2"/>
+  <path d="M20 9 l6.5 -1.5" stroke-dasharray="2 2"/>
+</svg>
+</span>
+                        Loss of PTM site
+                      </span>
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">The mutation causes a loss of post-translational modification, either on the mutated site or on another site.</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
+                      </p>
+                    </td>
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">of</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">phosphorylation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">glycosylation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">ubiquitination</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">acetylation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">methylation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">lipidation</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">proteolytic cleavage</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top">
+                  
+
+                  
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">on</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">mutated site</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">another site</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top border-t-2 border-slate-200">
+                  <td rowspan="17" class="border-r border-slate-100 px-3 py-2 align-top">
+                      <span class="flex items-center gap-1.5 whitespace-nowrap text-xs font-medium text-slate-700">
+                        <span class="inline-block h-3 w-3 shrink-0 rounded-[3px] bg-[#B84E00]"></span>
+                        Activity
+                      </span>
+                    </td>
+
+                  <td rowspan="2" class="px-3 py-2">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#F8E9DE] text-ink ring-[#B84E00]/50">
                         <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
   <circle cx="13" cy="12" r="5.5"/>
   <path d="M20 12 h9 l-3-3 M29 12 l-3 3"/>
@@ -805,23 +1008,141 @@ measures the coverage of this vocabulary.</p>
 </span>
                         Gain of a new activity
                       </span>
-                      <p class="mt-1 max-w-xs text-xs text-slate-600">The mutant performs an activity the wild-type protein does not have.</p>
-                      <p class="mt-1 max-w-xs text-[11px] text-violet-800">
-                        quantity: rate of the new activity
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">The mutation leads to a new activity, either of the mutated protein or of a protein partner.</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
                       </p>
                     </td>
 
-                  <td class="whitespace-nowrap px-3 py-2 font-mono text-xs text-slate-500">as:</td>
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">type</td>
                   <td class="px-3 py-2">
                     <span class="flex flex-wrap gap-1">
-                      <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">new catalytic product</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">new substrate</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">new pathway coupling</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">new interaction-mediated function</span>
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">catalytic</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">channel gating</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">transport</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">transcriptional</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">motor</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">scaffolding</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top">
+                  
+
+                  
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">of</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">self</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">protein partner</span>
                     </span>
                   </td>
                 </tr><tr class="align-top border-t border-slate-100">
                   
 
-                  <td rowspan="1" class="px-3 py-2">
-                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-rose-50 text-rose-800 ring-rose-200">
+                  <td rowspan="2" class="px-3 py-2">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#F8E9DE] text-ink ring-[#B84E00]/50">
+                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="12" cy="12" r="5.5"/>
+  <path d="M19 12 h8 l-2.5-2.5 M27 12 l-2.5 2.5"/>
+  <path d="M19 6.5 h8 M19 17.5 h8" stroke-width="1"/>
+  <path d="M34 17 v-10 l-2 2 M34 7 l2 2" stroke-width="1.1"/>
+</svg>
+</span>
+                        Increased activity
+                      </span>
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">The mutation increases the activity with respect to the wild-type, either of the mutated protein or of a protein partner.</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
+                      </p>
+                    </td>
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">type</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">catalytic</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">channel gating</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">transport</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">transcriptional</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">motor</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">scaffolding</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top">
+                  
+
+                  
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">of</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">self</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">protein partner</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top border-t border-slate-100">
+                  
+
+                  <td rowspan="2" class="px-3 py-2">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#F8E9DE] text-ink ring-[#B84E00]/50">
+                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="12" cy="12" r="5.5"/>
+  <path d="M19 12 h8 l-2.5-2.5 M27 12 l-2.5 2.5" stroke-dasharray="2 2"/>
+  <path d="M34 7 v10 l-2-2 M34 17 l2-2" stroke-width="1.1"/>
+</svg>
+</span>
+                        Decreased activity
+                      </span>
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">The mutation decreases the activity with respect to the wild-type, either of the mutated protein or of a protein partner.</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
+                      </p>
+                    </td>
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">type</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">catalytic</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">channel gating</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">transport</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">transcriptional</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">motor</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">scaffolding</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top">
+                  
+
+                  
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">of</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">self</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">protein partner</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top border-t border-slate-100">
+                  
+
+                  <td rowspan="2" class="px-3 py-2">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#F8E9DE] text-ink ring-[#B84E00]/50">
+                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="22" cy="12" r="5.5"/>
+</svg>
+</span>
+                        Loss of an activity
+                      </span>
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">The mutation causes the loss of one of the activities of the wild-type protein or of a protein partner.</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
+                      </p>
+                    </td>
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">type</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">catalytic</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">channel gating</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">transport</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">transcriptional</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">motor</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">scaffolding</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top">
+                  
+
+                  
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">of</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">self</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">protein partner</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top border-t border-slate-100">
+                  
+
+                  <td rowspan="2" class="px-3 py-2">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#F8E9DE] text-ink ring-[#B84E00]/50">
                         <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
   <path d="M3 12 h8" stroke-dasharray="2 2"/>
   <circle cx="18" cy="12" r="5"/>
@@ -829,48 +1150,138 @@ measures the coverage of this vocabulary.</p>
   <circle cx="40" cy="12" r="3.5"/>
 </svg>
 </span>
-                        Gain of response to a non-cognate signal
+                        Gain of response to a non-cognate partner
                       </span>
-                      <p class="mt-1 max-w-xs text-xs text-slate-600">The protein is driven through its ordinary downstream pathway by an input the wild-type protein does not respond to.</p>
-                      <p class="mt-1 max-w-xs text-[11px] text-violet-800">
-                        quantity: EC50 of the new input; fold activation
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">The mutant protein responds functionally to a partner the wild-type protein does not respond to.</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
                       </p>
                     </td>
 
-                  <td class="whitespace-nowrap px-3 py-2 font-mono text-xs text-slate-500">to:</td>
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">to</td>
                   <td class="px-3 py-2">
                     <span class="flex flex-wrap gap-1">
-                      <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">non-cognate ligand</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">antagonist</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">new activating partner</span>
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">self protein</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">other protein</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">peptide</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">nucleotide</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">substrate</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">DNA</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">RNA</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">membrane</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">metal ion</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">other ligand</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top">
+                  
+
+                  
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">origin</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">endogenous</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">exogenous</span>
                     </span>
                   </td>
                 </tr><tr class="align-top border-t border-slate-100">
                   
 
-                  <td rowspan="1" class="px-3 py-2">
-                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-rose-50 text-rose-800 ring-rose-200">
+                  <td rowspan="2" class="px-3 py-2">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#F8E9DE] text-ink ring-[#B84E00]/50">
                         <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
   <circle cx="22" cy="12" r="5.5"/>
 </svg>
 </span>
-                        Loss of response to a cognate signal
+                        Increased response to a cognate partner
                       </span>
-                      <p class="mt-1 max-w-xs text-xs text-slate-600">The protein is no longer driven by an input the wild-type protein responds to: it stays idle when the input is present.</p>
-                      <p class="mt-1 max-w-xs text-[11px] text-violet-800">
-                        quantity: EC50 shift; loss of stimulation
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">The mutant protein has an increased functional response to a partner the wild-type protein already responds to.</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
                       </p>
                     </td>
 
-                  <td class="whitespace-nowrap px-3 py-2 font-mono text-xs text-slate-500">to:</td>
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">to</td>
                   <td class="px-3 py-2">
                     <span class="flex flex-wrap gap-1">
-                      <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">cognate ligand</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">agonist</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">upstream activating partner</span>
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">self protein</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">other protein</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">peptide</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">nucleotide</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">substrate</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">DNA</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">RNA</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">membrane</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">metal ion</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">other ligand</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top">
+                  
+
+                  
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">origin</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">endogenous</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">exogenous</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top border-t border-slate-100">
+                  
+
+                  <td rowspan="2" class="px-3 py-2">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#F8E9DE] text-ink ring-[#B84E00]/50">
+                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="22" cy="12" r="5.5"/>
+</svg>
+</span>
+                        Decreased response to a cognate partner
+                      </span>
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">The mutant protein has a decreased functional response to a partner the wild-type protein already responds to.</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
+                      </p>
+                    </td>
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">to</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">self protein</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">other protein</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">peptide</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">nucleotide</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">substrate</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">DNA</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">RNA</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">membrane</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">metal ion</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">other ligand</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top">
+                  
+
+                  
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">origin</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">endogenous</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">exogenous</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top border-t border-slate-100">
+                  
+
+                  <td rowspan="2" class="px-3 py-2">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#F8E9DE] text-ink ring-[#B84E00]/50">
+                        <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="22" cy="12" r="5.5"/>
+</svg>
+</span>
+                        Loss of response to a cognate partner
+                      </span>
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">The mutant protein does not functionally respond to a partner the wild-type protein responds to.</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
+                      </p>
+                    </td>
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">to</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">self protein</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">other protein</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">peptide</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">nucleotide</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">substrate</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">DNA</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">RNA</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">membrane</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">metal ion</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">other ligand</span>
+                    </span>
+                  </td>
+                </tr><tr class="align-top">
+                  
+
+                  
+
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">origin</td>
+                  <td class="px-3 py-2">
+                    <span class="flex flex-wrap gap-1">
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">endogenous</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">exogenous</span>
                     </span>
                   </td>
                 </tr><tr class="align-top border-t border-slate-100">
                   
 
                   <td rowspan="1" class="px-3 py-2">
-                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-rose-50 text-rose-800 ring-rose-200">
+                      <span class="inline-flex items-center gap-1.5 rounded px-2 py-1 text-xs ring-1 ring-inset bg-[#F8E9DE] text-ink ring-[#B84E00]/50">
                         <span class="shrink-0 opacity-70 [&amp;&gt;svg]:h-4 [&amp;&gt;svg]:w-7"><svg viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
   <circle cx="11" cy="12" r="5.5"/>
   <circle cx="33" cy="12" r="5.5"/>
@@ -878,18 +1289,18 @@ measures the coverage of this vocabulary.</p>
   <path d="M20 7 l6 10 M26 7 l-6 10" stroke-width="1.2"/>
 </svg>
 </span>
-                        Interference with the wild-type protein
+                        Interference with the wild-type protein activity
                       </span>
-                      <p class="mt-1 max-w-xs text-xs text-slate-600">The mutant lowers the activity of the wild-type protein it coexists with — the antimorphic effect.</p>
-                      <p class="mt-1 max-w-xs text-[11px] text-violet-800">
-                        quantity: inhibition of the wild-type protein at a stated mutant:wild-type ratio
+                      <p class="mt-1 max-w-xs text-xs text-slate-600">The mutant protein lowers the activity of the wild-type it coexists with (antimorphic or dominant-negative effect), either by sequestrating a partner the wild-type needs, by sequestrating a substrate the wild-type acts on, or by poisoning a hybrid complex in which the mutant assembles with wild-type subunits into a nonfunctional mixed complex. This effect only arises in heterozygotes.</p>
+                      <p class="mt-1 max-w-xs text-xs text-ink-3">
+                        quantity allowed
                       </p>
                     </td>
 
-                  <td class="whitespace-nowrap px-3 py-2 font-mono text-xs text-slate-500">by:</td>
+                  <td class="whitespace-nowrap px-3 py-2 text-sm text-ink-3">by</td>
                   <td class="px-3 py-2">
                     <span class="flex flex-wrap gap-1">
-                      <span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">sequestration of a shared partner</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">poisoning of a hybrid complex</span><span class="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] text-slate-700">substrate trapping</span>
+                      <span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">sequestration of a shared partner</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">sequestration of a substrate</span><span class="rounded bg-surface px-2 py-0.5 text-[13px] font-semibold text-ink">poisoning of a hybrid complex</span>
                     </span>
                   </td>
                 </tr>
@@ -899,145 +1310,137 @@ measures the coverage of this vocabulary.</p>
 
   <details class="mt-4 rounded-lg border border-slate-200 bg-slate-50 px-3 py-2">
     <summary class="cursor-pointer text-xs font-medium text-slate-600">As the annotators are shown it</summary>
-    <pre class="mt-2 overflow-x-auto text-[11px] leading-relaxed text-slate-600">### Interactions
+    <pre class="mt-2 overflow-x-auto text-[11px] leading-relaxed text-slate-600">### Binding and Interactions
 
-- **Increase binding affinity** — Strengthens an interaction the wild-type protein already makes.
-  - `with:` `protein`, `self`, `ligand`, `nucleotide`, `substrate`, `DNA`, `RNA`, `membrane`, `metal ion`
-  - quantity, when reported: Kd; Ki; kon/koff; competition IC50; relative BRET or pulldown signal
-- **Decrease binding affinity** — Weakens an interaction the wild-type protein makes, without abolishing it.
-  - `with:` `protein`, `self`, `ligand`, `nucleotide`, `substrate`, `DNA`, `RNA`, `membrane`, `metal ion`
-  - quantity, when reported: Kd; Ki; kon/koff; competition IC50; relative BRET or pulldown signal
-- **Loss of binding affinity** — Abolishes an existing contact: the source reports the interaction absent or below the detection limit of its assay. A weaker interaction is a decrease, not a loss.
-  - `with:` `protein`, `self`, `ligand`, `nucleotide`, `substrate`, `DNA`, `RNA`, `membrane`, `metal ion`
-  - quantity, when reported: detection limit of the binding assay
-- **Altered binding specificity** — The site still binds, but what it accepts changes. Both ends are recorded: what is no longer recognised, and what is now.
-  - `from:` `cognate ligand`, `cognate substrate`, `cognate protein`, `cognate DNA`, `cognate RNA`
-  - `to:` `non-cognate ligand`, `antagonist`, `non-cognate substrate`, `non-cognate protein`, `non-cognate DNA`, `non-cognate RNA`
-  - quantity, when reported: preference ratio between the new and the former partner
-- **New binding interface** — Creates an interface for a partner the wild-type protein does not bind at all.
-  - `with:` `protein`, `self`, `ligand`, `DNA`, `RNA`, `membrane`
-  - quantity, when reported: Kd of the new complex
-- **Interactome rewiring** — The set of partners changes as a whole. A consequence of several binding steps, which carry the quantities; this step carries none.
-  - `toward:` `gained partners`, `lost partners`, `shifted target set`
-  - quantity: none — leave `quantity` null
+- **Gain of an interaction partner** — Creates a new intermolecular interaction with a partner the wild-type protein does not bind. `origin` specifies whether the partner is from the host organism or not (e.g. a drug).
+  - `with:` `self protein`, `other protein`, `peptide`, `nucleotide`, `substrate`, `DNA`, `RNA`, `membrane`, `metal ion`, `other ligand`
+  - `origin:` `endogenous`, `exogenous`
+- **Increase of binding affinity** — Strengthens an intermolecular interaction the wild-type protein already makes. `origin` specifies whether the partner is from the host organism or not (e.g. a drug).
+  - `with:` `self protein`, `other protein`, `peptide`, `nucleotide`, `substrate`, `DNA`, `RNA`, `membrane`, `metal ion`, `other ligand`
+  - `origin:` `endogenous`, `exogenous`
+- **Decrease of binding affinity** — Weakens an intermolecular interaction the wild-type protein already makes. `origin` specifies whether the partner is from the host organism or not (e.g. a drug).
+  - `with:` `self protein`, `other protein`, `peptide`, `nucleotide`, `substrate`, `DNA`, `RNA`, `membrane`, `metal ion`, `other ligand`
+  - `origin:` `endogenous`, `exogenous`
+- **Loss of an interaction partner** — Abolishes an existing intermolecular interaction (the interaction is absent or below the detection limit of the assay). `origin` specifies whether the partner is from the host organism or not (e.g. a drug).
+  - `with:` `self protein`, `other protein`, `peptide`, `nucleotide`, `substrate`, `DNA`, `RNA`, `membrane`, `metal ion`, `other ligand`
+  - `origin:` `endogenous`, `exogenous`
 
-### Conformation and regulation
+### Oligomerization and Assembly
 
-- **Loss of autoinhibition** — Frees a functional module from a restraint carried by the protein itself or by a bound regulator.
-  - `of:` `intramolecular contact`, `autoinhibitory segment`, `regulatory subunit`, `pseudosubstrate`
-  - quantity, when reported: conformational biosensor signal (FRET)
-- **Gain of autoinhibition** — Locks a functional module under a restraint the wild-type protein does not impose, or tightens one it does.
-  - `of:` `intramolecular contact`, `autoinhibitory segment`, `regulatory subunit`, `pseudosubstrate`
-  - quantity, when reported: conformational biosensor signal (FRET)
-- **Conformational equilibrium shift** — Shifts the population of conformers toward another state than the wild-type protein favours.
-  - `toward:` `active state`, `inactive state`, `open state`, `closed state`, `high-affinity state`, `low-affinity state`
-  - quantity, when reported: equilibrium constant; fraction in the active state; ΔG between states
-- **Loss of regulatory dependence** — The protein performs its activity without the input that normally gates it: it is active when the input is absent.
-  - `independent of:` `ligand`, `upstream kinase`, `upstream GTPase`, `cofactor`, `nucleotide`, `voltage`, `GEF/GAP`, `membrane recruitment`, `allosteric inhibitor`, `allosteric activator`, `proteolytic activation`
-  - quantity, when reported: activity without the input, as a share of the stimulated maximum; EC50 shift
-- **Gain of regulatory dependence** — The protein now requires an input that does not gate the wild-type protein, and is idle whenever that input is absent.
-  - `dependent on:` `ligand`, `upstream kinase`, `upstream GTPase`, `cofactor`, `nucleotide`, `voltage`, `GEF/GAP`, `membrane recruitment`, `allosteric activator`, `proteolytic activation`
-  - quantity, when reported: activity without the input, as a share of the stimulated maximum; EC50 shift
-- **Folding destabilization** — Lowers the stability of the folded state.
-  - `of:` `the whole protein`, `a domain`, `an interface`, `a local element`
-  - quantity, when reported: ΔΔG of unfolding; ΔTm
-- **Folding stabilization** — Raises the stability of the folded state.
-  - `of:` `the whole protein`, `a domain`, `an interface`, `a local element`
-  - quantity, when reported: ΔΔG of unfolding; ΔTm
-
-### Chemistry and assembly
-
-- **Gain of PTM site** — Creates a residue that becomes a substrate for a modifying enzyme.
-  - `of:` `phosphorylation`, `glycosylation`, `ubiquitination`, `acetylation`, `methylation`, `lipidation`, `proteolytic cleavage`
-  - quantity, when reported: modification stoichiometry or signal
-- **Loss of PTM site** — Removes a regulatory modification the wild-type sequence carries.
-  - `of:` `phosphorylation`, `glycosylation`, `ubiquitination`, `acetylation`, `methylation`, `lipidation`, `proteolytic cleavage`
-  - quantity: none — leave `quantity` null
-- **Gain of higher-order assembly** — The protein forms an assembly of indefinite stoichiometry the wild-type protein does not form, or forms more of it.
+- **Change of protein oligomerization state** — The mutant protein adopts a different oligomerization state than the wild-type protein.
+  - `into:` `higher-order homo-oligomer`, `lower-order homo-oligomer`, `higher-order hetero-oligomer`, `lower-order hetero-oligomer`
+- **Gain of macromolecular assembly** — The mutant protein forms a macromolecular assembly that the wild-type protein does not form.
   - `into:` `condensate`, `amyloid fibril`, `amorphous aggregate`, `filament`
-  - quantity, when reported: fraction assembled; saturation concentration
-- **Loss of higher-order assembly** — Prevents an assembly of indefinite stoichiometry the wild-type protein forms.
+- **Increase of macromolecular assembly** — The mutant protein increases the macromolecular assembly formation with respect to the wild-type, or forms assemblies that persist longer.
+  - `into:` `condensate`, `amyloid fibril`, `amorphous aggregate`, `filament`
+- **Decrease of macromolecular assembly** — The mutant protein decreases macromolecular assembly formation or forms an assembly that is less persistent.
   - `of:` `condensate`, `amyloid fibril`, `amorphous aggregate`, `filament`
-  - quantity, when reported: fraction assembled; saturation concentration
+- **Loss of macromolecular assembly** — The mutant protein does not form a macromolecular assembly that the wild-type protein forms.
+  - `of:` `condensate`, `amyloid fibril`, `amorphous aggregate`, `filament`
 
-### Location and amount
+### Conformational change
 
-- **Change of localization** — Changes where the protein resides in the cell.
-  - `by:` `loss of targeting signal`, `gain of targeting signal`, `membrane recruitment`, `release from anchor`
-  - quantity, when reported: nuclear/cytoplasmic ratio; fraction at the membrane
-- **Increased protein abundance** — Raises the steady-state amount of the protein without changing what one molecule does.
-  - `by:` `loss of degron`, `increased stability`, `escape from proteolysis`
-  - quantity, when reported: half-life; steady-state protein level
-- **Decreased protein abundance** — Lowers the steady-state amount of the protein without changing what one molecule does.
-  - `by:` `gain of degron`, `decreased stability`, `increased proteolysis`, `impaired maturation`
-  - quantity, when reported: half-life; steady-state protein level
+- **Conformational equilibrium shift** — Shifts the wild-type population of conformers toward other states.
+  - `toward:` `active state`, `inactive state`, `open state`, `closed state`, `high-affinity state`, `low-affinity state`
+
+### Regulation
+
+- **Gain of autoinhibition** — The mutant protein&#39;s activity is restrained by an intramolecular interaction that the wild-type protein does not form, or forms more weakly. Autoinhibition is a mechanism in which a region of a protein suppresses the protein&#39;s own activity. Inhibition by another molecule is a distinct regulatory step.
+  - `through:` `establishment or strengthening of inhibitory intramolecular interactions`, `occlusion of the catalytic site`, `stabilization of the inactive conformation`
+- **Loss of autoinhibition** — A mutation weakens or removes an intramolecular interaction that restrains the activity of the wild-type protein.
+  - `through:` `disruption or weakening of inhibitory intramolecular interactions`, `increased accessibility of the catalytic site`, `stabilization of the active conformation`
+- **Gain of dependence on activating regulation** — The protein becomes increasingly or newly dependent on an activating input to achieve or maintain its activity. `origin` specifies whether the partner is from the host organism or not (e.g. a drug).
+  - `becomes dependent of:` `upstream receptor activation`, `phosphorylation`, `dephosphorylation`, `upstream GTPase binding`, `GEF-mediated nucleotide exchange`, `regulatory protein binding`, `ligand binding`, `small molecule binding`, `nucleotide binding`, `lipid binding`, `cofactor binding`, `membrane recruitment`, `subcellular relocalization`, `dimerization or oligomerization`, `proteolytic cleavage`, `other post-translational modification`
+  - `origin:` `endogenous`, `exogenous`
+- **Loss of dependence on activating regulation** — The protein becomes partially or completely independent of an activating input normally required for its activity. `origin` specifies whether the partner is from the host organism or not (e.g. a drug).
+  - `becomes independent of:` `upstream receptor activation`, `phosphorylation`, `dephosphorylation`, `upstream GTPase binding`, `GEF-mediated nucleotide exchange`, `regulatory protein binding`, `ligand binding`, `small molecule binding`, `nucleotide binding`, `lipid binding`, `cofactor binding`, `membrane recruitment`, `subcellular relocalization`, `dimerization or oligomerization`, `proteolytic cleavage`, `other post-translational modification`
+  - `origin:` `endogenous`, `exogenous`
+- **Gain of sensitivity to inhibitory regulation** — The protein becomes increasingly or newly sensitive to an inhibitory input, resulting in enhanced suppression of its activity in the presence of that input. `origin` specifies whether the partner is from the host organism or not (e.g. a drug).
+  - `becomes more sensitive to:` `upstream receptor activation`, `phosphorylation`, `dephosphorylation`, `upstream GTPase binding`, `GEF-mediated nucleotide exchange`, `regulatory protein binding`, `ligand binding`, `small molecule binding`, `nucleotide binding`, `lipid binding`, `cofactor binding`, `membrane recruitment`, `subcellular relocalization`, `dimerization or oligomerization`, `proteolytic cleavage`, `other post-translational modification`, `GAP`
+  - `origin:` `endogenous`, `exogenous`
+- **Loss of sensitivity to inhibitory regulation** — The protein becomes partially or completely insensitive to an inhibitory input that normally suppresses its activity. `origin` specifies whether the partner is from the host organism or not (e.g. a drug).
+  - `becomes less sensitive to:` `upstream receptor activation`, `phosphorylation`, `dephosphorylation`, `upstream GTPase binding`, `GEF-mediated nucleotide exchange`, `regulatory protein binding`, `ligand binding`, `small molecule binding`, `nucleotide binding`, `lipid binding`, `cofactor binding`, `membrane recruitment`, `subcellular relocalization`, `dimerization or oligomerization`, `proteolytic cleavage`, `other post-translational modification`, `GAP`
+  - `origin:` `endogenous`, `exogenous`
+
+### Conformational stability
+
+- **Increased stability** — The protein domain, monomer, or oligomeric complex exhibits increased structural stability compared with the wild type, as evidenced by a lower folding free energy, a higher melting temperature, slower denaturation, or increased stability of the oligomeric assembly. An `obligate oligomer` is a protein complex whose subunits require association for structural stability and/or biological function.
+  - `of:` `domain`, `monomer`, `homo-oligomer`, `obligate hetero-oligomer`
+- **Decreased stability** — The protein domain, monomer, or oligomeric complex exhibits reduced structural stability compared with the wild type, as evidenced by a higher folding free energy, a lower melting temperature, faster denaturation, or reduced stability of the oligomeric assembly. An `obligate oligomer` is a protein complex whose subunits require association for structural stability and/or biological function.
+  - `of:` `domain`, `monomer`, `homo-oligomer`, `obligate hetero-oligomer`
+
+### Abundance
+
+- **Increased protein abundance** — The abundance of the protein increases relative to the wild type, without necessarily altering, e.g., its intrinsic activity, molecular function, or subcellular localization.
+  - `by:` `longer half-life`, `increased structural stability`, `increased protein synthesis`, `reduced degradation`, `higher proteolytic resistance`
+- **Decreased protein abundance** — The abundance of the protein decreases relative to the wild type, without necessarily altering, e.g., its intrinsic activity, molecular function, or subcellular localization.
+  - `by:` `shorter half-life`, `decreased structural stability`, `decreased protein synthesis`, `increased degradation`, `lower proteolytic resistance`
+
+### Localization
+
+- **Change of localization** — The protein localizes to a different cellular compartment than the wild-type protein. `from` is where the wild-type protein is localized and `to` specifies the new localization of the mutant.
+  - `from:` `nucleus`, `cytoplasm`, `plasma membrane`, `endoplasmic reticulum`, `Golgi apparatus`, `endosome`, `lysosome`, `mitochondria`, `extracellular`
+  - `to:` `nucleus`, `cytoplasm`, `plasma membrane`, `endoplasmic reticulum`, `Golgi apparatus`, `endosome`, `lysosome`, `mitochondria`, `extracellular`
+
+### Post-translational modification (PTM)
+
+- **Gain of PTM site** — The mutation leads to a new post-translational modification, either on the mutated site or on another site.
+  - `of:` `phosphorylation`, `glycosylation`, `ubiquitination`, `acetylation`, `methylation`, `lipidation`, `proteolytic cleavage`
+  - `on:` `mutated site`, `another site`
+- **Increased PTM** — The mutation increases the level of post-translational modification, either on the mutated site or on another site.
+  - `of:` `phosphorylation`, `glycosylation`, `ubiquitination`, `acetylation`, `methylation`, `lipidation`, `proteolytic cleavage`
+  - `on:` `mutated site`, `another site`
+- **Decreased PTM** — The mutation decreases the level of post-translational modification, either on the mutated site or on another site.
+  - `of:` `phosphorylation`, `glycosylation`, `ubiquitination`, `acetylation`, `methylation`, `lipidation`, `proteolytic cleavage`
+  - `on:` `mutated site`, `another site`
+- **Loss of PTM site** — The mutation causes a loss of post-translational modification, either on the mutated site or on another site.
+  - `of:` `phosphorylation`, `glycosylation`, `ubiquitination`, `acetylation`, `methylation`, `lipidation`, `proteolytic cleavage`
+  - `on:` `mutated site`, `another site`
 
 ### Activity
 
-- **Increase in intrinsic activity** — Each mutant molecule performs more of an activity the wild-type protein already has.
-  - `of:` `catalytic`, `channel gating`, `transport`, `transcriptional`, `chromatin`, `effector engagement`, `motor`, `scaffolding`
-  - quantity, when reported: kcat; kcat/Km; basal activity; open probability
-- **Decrease in intrinsic activity** — Each mutant molecule performs less of an activity the wild-type protein already has, without abolishing it.
-  - `of:` `catalytic`, `channel gating`, `transport`, `transcriptional`, `chromatin`, `effector engagement`, `motor`, `scaffolding`
-  - quantity, when reported: kcat; kcat/Km; basal activity; open probability
-- **Loss of an activity** — The mutant no longer performs an activity the wild-type protein has: the source reports it absent or at background. Reduced activity is a decrease, not a loss.
-  - `of:` `catalytic`, `channel gating`, `transport`, `transcriptional`, `chromatin`, `effector engagement`, `motor`, `scaffolding`
-  - quantity, when reported: residual activity, as a share of wild-type
-- **Gain of a new activity** — The mutant performs an activity the wild-type protein does not have.
-  - `as:` `new catalytic product`, `new substrate`, `new pathway coupling`, `new interaction-mediated function`
-  - quantity, when reported: rate of the new activity
-- **Gain of response to a non-cognate signal** — The protein is driven through its ordinary downstream pathway by an input the wild-type protein does not respond to.
-  - `to:` `non-cognate ligand`, `antagonist`, `new activating partner`
-  - quantity, when reported: EC50 of the new input; fold activation
-- **Loss of response to a cognate signal** — The protein is no longer driven by an input the wild-type protein responds to: it stays idle when the input is present.
-  - `to:` `cognate ligand`, `agonist`, `upstream activating partner`
-  - quantity, when reported: EC50 shift; loss of stimulation
-- **Interference with the wild-type protein** — The mutant lowers the activity of the wild-type protein it coexists with — the antimorphic effect.
-  - `by:` `sequestration of a shared partner`, `poisoning of a hybrid complex`, `substrate trapping`
-  - quantity, when reported: inhibition of the wild-type protein at a stated mutant:wild-type ratio</pre>
+- **Gain of a new activity** — The mutation leads to a new activity, either of the mutated protein or of a protein partner.
+  - `type:` `catalytic`, `channel gating`, `transport`, `transcriptional`, `motor`, `scaffolding`
+  - `of:` `self`, `protein partner`
+- **Increased activity** — The mutation increases the activity with respect to the wild-type, either of the mutated protein or of a protein partner.
+  - `type:` `catalytic`, `channel gating`, `transport`, `transcriptional`, `motor`, `scaffolding`
+  - `of:` `self`, `protein partner`
+- **Decreased activity** — The mutation decreases the activity with respect to the wild-type, either of the mutated protein or of a protein partner.
+  - `type:` `catalytic`, `channel gating`, `transport`, `transcriptional`, `motor`, `scaffolding`
+  - `of:` `self`, `protein partner`
+- **Loss of an activity** — The mutation causes the loss of one of the activities of the wild-type protein or of a protein partner.
+  - `type:` `catalytic`, `channel gating`, `transport`, `transcriptional`, `motor`, `scaffolding`
+  - `of:` `self`, `protein partner`
+- **Gain of response to a non-cognate partner** — The mutant protein responds functionally to a partner the wild-type protein does not respond to.
+  - `to:` `self protein`, `other protein`, `peptide`, `nucleotide`, `substrate`, `DNA`, `RNA`, `membrane`, `metal ion`, `other ligand`
+  - `origin:` `endogenous`, `exogenous`
+- **Increased response to a cognate partner** — The mutant protein has an increased functional response to a partner the wild-type protein already responds to.
+  - `to:` `self protein`, `other protein`, `peptide`, `nucleotide`, `substrate`, `DNA`, `RNA`, `membrane`, `metal ion`, `other ligand`
+  - `origin:` `endogenous`, `exogenous`
+- **Decreased response to a cognate partner** — The mutant protein has a decreased functional response to a partner the wild-type protein already responds to.
+  - `to:` `self protein`, `other protein`, `peptide`, `nucleotide`, `substrate`, `DNA`, `RNA`, `membrane`, `metal ion`, `other ligand`
+  - `origin:` `endogenous`, `exogenous`
+- **Loss of response to a cognate partner** — The mutant protein does not functionally respond to a partner the wild-type protein responds to.
+  - `to:` `self protein`, `other protein`, `peptide`, `nucleotide`, `substrate`, `DNA`, `RNA`, `membrane`, `metal ion`, `other ligand`
+  - `origin:` `endogenous`, `exogenous`
+- **Interference with the wild-type protein activity** — The mutant protein lowers the activity of the wild-type it coexists with (antimorphic or dominant-negative effect), either by sequestrating a partner the wild-type needs, by sequestrating a substrate the wild-type acts on, or by poisoning a hybrid complex in which the mutant assembles with wild-type subunits into a nonfunctional mixed complex. This effect only arises in heterozygotes.
+  - `by:` `sequestration of a shared partner`, `sequestration of a substrate`, `poisoning of a hybrid complex`</pre>
   </details>
 </div>
     </article>
   </div>
 
-        </div>
-        <footer class="mt-12 border-t border-slate-200 pt-4 text-xs text-slate-500">
+      </div>
+      <footer class="mt-14 border-t border-line pt-4.5 pb-7 text-sm text-ink-3">
   <div class="flex flex-col gap-1 sm:flex-row sm:flex-wrap sm:items-baseline sm:gap-x-4">
     <span>
       Benoît de Witte ·
-      <a class="text-sky-700 underline" href="mailto:benoit.de.witte@ulb.be">benoit.de.witte@ulb.be</a>
+      <a href="mailto:benoit.de.witte@ulb.be">benoit.de.witte@ulb.be</a>
     </span>
     <span>3BIO &amp; IRIBHM, Université libre de Bruxelles</span>
     <span>Funded by F.R.S.-FNRS Télévie</span>
   </div>
 </footer>
-      </main>
-    </div>
-    <dialog id="demo-notice" aria-labelledby="demo-notice-title" class="m-auto w-[calc(100%-2rem)] max-w-lg rounded-lg border border-slate-200 bg-white p-6 text-slate-800 shadow-xl backdrop:bg-slate-900/40">
-  <h2 id="demo-notice-title" class="mb-3 text-lg font-semibold">This is a demo of OncoMechanome</h2>
-  <div class="space-y-3 text-sm text-slate-600">
-    <p>
-      OncoMechanome annotates cancer variants with the chain of molecular mechanisms that links the
-      amino-acid change to the change in protein activity. Each chain is built step by step by a
-      panel of LLM annotators, every step backed by a cited source, then consolidated by an arbiter.
-    </p>
-    <p>
-      This demo shows a sample of annotated variants. The full version, covering the complete set
-      of gain-of-function variants, will be available soon.
-    </p>
-    <p>
-      Questions or feedback: 
-      <a class="text-sky-700 underline" href="mailto:benoit.de.witte@ulb.be">benoit.de.witte@ulb.be</a>
-    </p>
-  </div>
-  <form method="dialog" class="mt-5 flex justify-end">
-    <button type="submit" class="rounded bg-slate-900 px-4 py-2 text-sm font-medium text-white hover:bg-slate-700">
-      Explore the demo
-    </button>
-  </form>
-</dialog>
-
-<script type="module">var e=`oncomechanome:demo-notice-seen`,t=document.getElementById(`demo-notice`),n=!1;try{n=localStorage.getItem(e)===`1`}catch{}t&&!n&&(t.addEventListener(`close`,()=>{try{localStorage.setItem(e,`1`)}catch{}}),t.showModal());</script>
-
-    <script type="module">var e=document.documentElement,t=document.getElementById(`nav-open`),n=window.matchMedia(`(min-width: 1024px)`);function r(e){try{localStorage.setItem(`oncomechanome:nav-collapsed`,e?`1`:`0`)}catch{}}function i(){n.matches?(delete e.dataset.navCollapsed,r(!1)):(e.dataset.navOpen=``,t.setAttribute(`aria-expanded`,`true`))}function a(){n.matches?(e.dataset.navCollapsed=``,r(!0)):(delete e.dataset.navOpen,t.setAttribute(`aria-expanded`,`false`))}t.addEventListener(`click`,i),document.getElementById(`nav-close`).addEventListener(`click`,a),document.getElementById(`nav-backdrop`).addEventListener(`click`,a),document.addEventListener(`keydown`,t=>{t.key===`Escape`&&`navOpen`in e.dataset&&a()}),n.addEventListener(`change`,()=>{delete e.dataset.navOpen,t.setAttribute(`aria-expanded`,`false`)});</script></body>
+    </main>
+  </body>
 </html>

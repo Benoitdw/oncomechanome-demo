@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <link rel="icon" href="/favicon_bg.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="generator" content="Astro v7.1.4">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&family=Source+Code+Pro:wght@400;500;600&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <title>Overview · OncoMechanome</title>
+  <link rel="stylesheet" href="/_astro/Layout.CHgzFCSo.css"></head>
+  <body class="min-h-screen">
+    <!-- Five destinations fit on one line, and the chain graph needs the full width: a header, not a
+         sidebar. On a phone the nav wraps under the logo instead of hiding behind a drawer. -->
+    <header class="border-b border-line bg-paper">
+      <div class="mx-auto flex max-w-[1440px] flex-wrap items-center gap-x-8 gap-y-3 px-4 py-3.5 sm:px-8 lg:px-14">
+        <a href="/" class="flex items-center gap-2.5 no-underline">
+          <img src="/favicon_black.svg" alt="" class="h-9 w-9">
+          <span class="font-display text-[19px] font-bold tracking-tight">OncoMechanome</span>
+        </a>
+        <nav aria-label="Main" class="order-3 flex w-full flex-wrap gap-1 sm:order-none sm:w-auto">
+          <a href="/" class="rounded-lg px-3 py-2 text-[15px] font-medium no-underline hover:bg-surface-2 hover:text-ink text-ink-2">
+                  Coverage
+                </a><a href="/genes" class="rounded-lg px-3 py-2 text-[15px] font-medium no-underline hover:bg-surface-2 hover:text-ink text-ink-2">
+                  Genes
+                </a><a href="/runs" class="rounded-lg px-3 py-2 text-[15px] font-medium no-underline hover:bg-surface-2 hover:text-ink text-ink-2">
+                  Runs
+                </a><a href="/stats" class="rounded-lg px-3 py-2 text-[15px] font-medium no-underline hover:bg-surface-2 hover:text-ink text-ink-2">
+                  Stats
+                </a><a href="/map" class="rounded-lg px-3 py-2 text-[15px] font-medium no-underline hover:bg-surface-2 hover:text-ink text-ink-2">
+                  Map
+                </a><a href="/docs" aria-current="page" class="rounded-lg px-3 py-2 text-[15px] font-medium no-underline hover:bg-surface-2 hover:text-ink bg-surface-2 font-semibold text-ink">
+                  Docs
+                </a>
+        </nav>
+        <div class="ml-auto w-full max-w-[300px] min-w-[200px] flex-1 sm:flex-none">
+          <style>astro-island,astro-slot,astro-static-slot{display:contents}</style><script>(()=>{var l=(n,t)=>{let i=async()=>{await(await n())()},e=typeof t.value=="object"?t.value:void 0,s={timeout:e==null?void 0:e.timeout};"requestIdleCallback"in window?window.requestIdleCallback(i,s):setTimeout(i,s.timeout||200)};(self.Astro||(self.Astro={})).idle=l;window.dispatchEvent(new Event("astro:idle"));})();</script><script>(()=>{var g=Object.defineProperty;var w=(a,s,c)=>s in a?g(a,s,{enumerable:!0,configurable:!0,writable:!0,value:c}):a[s]=c;var l=(a,s,c)=>w(a,typeof s!="symbol"?s+"":s,c);var E=new Set(["__proto__","constructor","prototype"]);{let a={0:t=>y(t),1:t=>c(t),2:t=>new RegExp(t),3:t=>new Date(t),4:t=>new Map(c(t)),5:t=>new Set(c(t)),6:t=>BigInt(t),7:t=>new URL(t),8:t=>new Uint8Array(t),9:t=>new Uint16Array(t),10:t=>new Uint32Array(t),11:t=>Number.POSITIVE_INFINITY*t},s=t=>{let[p,e]=t;return p in a?a[p](e):void 0},c=t=>t.map(s),y=t=>typeof t!="object"||t===null?t:Object.fromEntries(Object.entries(t).map(([p,e])=>[p,s(e)]));class f extends HTMLElement{constructor(){super(...arguments);l(this,"Component");l(this,"hydrator");l(this,"hydrate",async()=>{var b;if(!this.hydrator||!this.isConnected)return;let e=(b=this.parentElement)==null?void 0:b.closest("astro-island[ssr]");if(e){e.addEventListener("astro:hydrate",this.hydrate,{once:!0});return}let r=this.querySelectorAll("astro-slot"),n={},d=this.querySelectorAll("template[data-astro-template]");for(let o of d){let i=o.closest(this.tagName);i!=null&&i.isSameNode(this)&&(n[o.getAttribute("data-astro-template")||"default"]=o.innerHTML,o.remove())}for(let o of r){let i=o.closest(this.tagName);i!=null&&i.isSameNode(this)&&(n[o.getAttribute("name")||"default"]=o.innerHTML)}let u;try{u=this.hasAttribute("props")?y(JSON.parse(this.getAttribute("props"))):{}}catch(o){let i=this.getAttribute("component-url")||"<unknown>",v=this.getAttribute("component-export");throw v&&(i+=` (export ${v})`),console.error(`[hydrate] Error parsing props for component ${i}`,this.getAttribute("props"),o),o}let h;await this.hydrator(this)(this.Component,u,n,{client:this.getAttribute("client")}),this.removeAttribute("ssr"),this.dispatchEvent(new CustomEvent("astro:hydrate"))});l(this,"unmount",()=>{this.isConnected||this.dispatchEvent(new CustomEvent("astro:unmount"))})}disconnectedCallback(){document.removeEventListener("astro:after-swap",this.unmount),document.addEventListener("astro:after-swap",this.unmount,{once:!0})}connectedCallback(){if(!this.hasAttribute("await-children")||document.readyState==="interactive"||document.readyState==="complete")this.childrenConnectedCallback();else{let e=()=>{document.removeEventListener("DOMContentLoaded",e),r.disconnect(),this.childrenConnectedCallback()},r=new MutationObserver(()=>{var n;((n=this.lastChild)==null?void 0:n.nodeType)===Node.COMMENT_NODE&&this.lastChild.nodeValue==="astro:end"&&(this.lastChild.remove(),e())});r.observe(this,{childList:!0}),document.addEventListener("DOMContentLoaded",e)}}async childrenConnectedCallback(){let e=this.getAttribute("before-hydration-url");e&&await import(e),this.start()}getRetryImportUrl(e){let r=new URL(e,document.baseURI);return r.searchParams.set("astro-retry",Date.now().toString()),r.toString()}async importWithRetry(e){try{return await import(e)}catch(r){return await new Promise(n=>setTimeout(n,1e3)),import(this.getRetryImportUrl(e))}}handleHydrationError(e){let r=this.getAttribute("component-url"),n=new CustomEvent("astro:hydration-error",{cancelable:!0,bubbles:!0,composed:!0,detail:{error:e,componentUrl:r}});this.dispatchEvent(n)&&console.error(`[astro-island] Error hydrating ${r}`,e)}async start(){let e=JSON.parse(this.getAttribute("opts")),r=this.getAttribute("client");if(Astro[r]===void 0){window.addEventListener(`astro:${r}`,()=>this.start(),{once:!0});return}try{await Astro[r](async()=>{let n=this.getAttribute("renderer-url");try{let[d,{default:u}]=await Promise.all([this.importWithRetry(this.getAttribute("component-url")),n?this.importWithRetry(n):Promise.resolve({default:()=>()=>{}})]),h=this.getAttribute("component-export")||"default";if(h.includes(".")){this.Component=d;for(let m of h.split(".")){if(E.has(m)||!this.Component||typeof this.Component!="object"&&typeof this.Component!="function"||!Object.hasOwn(this.Component,m))throw new Error(`Invalid component export path: ${h}`);this.Component=this.Component[m]}}else{if(E.has(h))throw new Error(`Invalid component export path: ${h}`);this.Component=d[h]}return this.hydrator=u,this.hydrate}catch(d){return this.handleHydrationError(d),()=>{}}},e,this)}catch(n){this.handleHydrationError(n)}}attributeChangedCallback(){this.hydrate()}}l(f,"observedAttributes",["props"]),customElements.get("astro-island")||customElements.define("astro-island",f)}})();</script><astro-island uid="1Rj1rM" component-url="/_astro/SiteSearch.ClZyH2g3.js" component-export="default" renderer-url="/_astro/client.svelte.C-yeAsP6.js" props="{&quot;base&quot;:[0,&quot;/&quot;]}" ssr client="idle" opts="{&quot;name&quot;:&quot;SiteSearch&quot;,&quot;value&quot;:true}" await-children><!--[--><div class="relative"><input value="" type="search" placeholder="BRAF V600E…   Ctrl K" aria-label="Search a gene or variant" class="min-h-10 w-full rounded-lg border border-slate-300 bg-white px-3 text-[15px]"/> <!--[-1--><!--]--></div><!--]--><!--astro:end--></astro-island>
+        </div>
+      </div>
+      <p class="border-t border-line bg-surface px-4 py-1.5 text-center text-sm text-ink-2 sm:px-8 lg:px-14">
+            Read-only snapshot: no review actions.
+          </p>
+    </header>
+
+    <main class="mx-auto flex max-w-[1440px] min-w-0 flex-col px-4 py-8 sm:px-8 lg:px-14">
+      <h1 class="mb-6 font-display text-3xl font-semibold tracking-tight sm:text-4xl">Overview</h1>
+      <div class="min-w-0 flex-1">
+        
+  <div class="flex flex-col gap-6 lg:flex-row lg:gap-8">
+    <nav class="text-sm lg:w-48 lg:shrink-0">
+      <ul class="flex flex-wrap gap-1 lg:block lg:space-y-1">
+        <li>
+              <a href="/docs/overview" class="block rounded px-2 py-1 bg-slate-100 font-medium">
+                Overview
+              </a>
+            </li><li>
+              <a href="/docs/step1-input" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Step 1 — Input
+              </a>
+            </li><li>
+              <a href="/docs/step2-annotate" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Step 2 — Annotate
+              </a>
+            </li><li>
+              <a href="/docs/vocabulary" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Vocabulary
+              </a>
+            </li><li>
+              <a href="/docs/agreement" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Agreement
+              </a>
+            </li><li>
+              <a href="/docs/storage" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Storage
+              </a>
+            </li><li>
+              <a href="/docs/cli-reference" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                CLI reference
+              </a>
+            </li><li>
+              <a href="/docs/project-layout" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Project layout
+              </a>
+            </li><li>
+              <a href="/docs/site-architecture" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                This site&#39;s architecture
+              </a>
+            </li><li>
+              <a href="/docs/stats-metrics" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Stats page metrics
+              </a>
+            </li><li>
+              <a href="/docs/api" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Public API
+              </a>
+            </li>
+      </ul>
+    </nav>
+    <article class="prose prose-slate min-w-0 max-w-none prose-pre:overflow-x-auto">
+      <p>OncoMechanome annotates the molecular mechanism of cancer variants. Its output is <strong>not a category</strong>.
+It is a directed acyclic graph of labelled steps — a <em>mechanism chain</em> — saying what the
+substitution does and what follows from it, with a citation and a verbatim quote on every step.</p>
+<p>That distinction is the whole design. A category tells you <em>what</em> a variant does; it cannot say
+<em>why</em>, and it cannot tell apart two annotators that named the same events but chained them
+differently. A chain can, and measuring that difference is the point.</p>
+<h2 id="what-an-annotation-looks-like">What an annotation looks like</h2>
+<ul>
+<li>A <strong>step</strong> is one labelled event on <strong>one</strong> partner: a label from the
+<a href="/docs/vocabulary">vocabulary</a>, exactly one value for each slot that label declares, a free-text
+note saying what physically happens, and at least one source with a verbatim quote.</li>
+<li>A step may also carry a <strong>quantity</strong> — a Kd, a half-life, a ΔΔG, a fold change against wild type —
+when a cited source reports one, with its own source and quote.</li>
+<li>An <strong>edge</strong> from A to B means <em>A causes B</em>. A step with no incoming edge starts a chain; no step is
+special beyond that.</li>
+</ul>
+<p>Branches diverge when one event has genuinely separate consequences and converge when two events
+produce the same one. Both happen in real variants: <code>PPP2R1A R183W</code> loses binding to the B55 and
+B56 subunits <em>and</em> recruits striatin — one step per partner — and those together rewire holoenzyme
+assembly: several roots, one shared consequence. A variant can gain one interaction and lose
+another; both are recorded, and no single direction is forced onto the variant.</p>
+<h2 id="the-pipeline">The pipeline</h2>
+<ol>
+<li><strong>Step 1 — Input</strong> (<code>oncomechanome import</code>): a list of gene + protein change, from a TSV or the
+command line. Nothing else is stored about a variant. See <a href="/docs/step1-input">Step 1</a>.</li>
+<li><strong>Step 2 — Annotate</strong> (<code>oncomechanome annotate</code>): N annotators from N different vendors answer
+independently, shown the gene and the protein change only; a deterministic validator checks each
+answer; the panel’s agreement is measured on two axes; an arbiter — Gemini 3.1 Pro by default —
+<em>builds</em> the final chain. See <a href="/docs/step2-annotate">Step 2</a> and <a href="/docs/agreement">Agreement</a>.</li>
+</ol>
+<p>Everything lands in Postgres — see <a href="/docs/storage">Storage</a>.</p>
+<h2 id="three-properties-worth-knowing-before-reading-any-result">Three properties worth knowing before reading any result</h2>
+<p><strong>A model is shown the gene and the protein change, and nothing else.</strong> No curated description, no
+functional or structural annotation — and none is stored. Curated descriptions frequently state the
+mechanism in prose, so an annotation built on one would be a paraphrase of a curated conclusion
+rather than a read of the literature, and N models all shown the same sentence would agree for a
+reason that has nothing to do with evidence.</p>
+<p><strong>The panel size is a run parameter.</strong> Three annotators by default (Anthropic, OpenAI, Qwen), but
+nothing downstream assumes three: adding a fourth or fifth is one entry in the model registry and
+one in <code>--panel</code>. Every agreement measure reduces over however many valid answers there are.</p>
+<p><strong>Model identity is stored, and only hidden where hiding it matters.</strong> The arbiter sees
+<code>candidate_1 … candidate_N</code> and is never told which model wrote which, so it decides on the
+arguments; the site labels them “Annotator A, B, C” until you click to reveal. But the real model is
+recorded on every row, because “which model produces the most invalid answers, the most sources
+nobody else found, the steps the arbiter keeps” is one of the results this pipeline exists to
+produce. Candidate labels are shuffled per variant, so they are a display handle and never a
+grouping key — per-annotator statistics group by model.</p>
+<h2 id="requirements">Requirements</h2>
+<ul>
+<li>Docker, which runs the whole stack</li>
+<li>One <a href="https://openrouter.ai/keys">OpenRouter</a> API key, which covers the whole panel</li>
+</ul>
+<p>Only for running the CLI or the tests on the host rather than in a container:</p>
+<ul>
+<li>Python >=3.14, managed with <a href="https://docs.astral.sh/uv/">uv</a></li>
+</ul>
+<h2 id="setup">Setup</h2>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">docker</span><span style="color:#9ECBFF"> compose</span><span style="color:#9ECBFF"> up</span><span style="color:#79B8FF"> -d</span></span></code></pre>
+<p>That starts everything: Postgres, a one-shot <code>init</code> that applies the schema and mirrors the
+vocabulary, and the site itself on <a href="http://localhost:4321">http://localhost:4321</a>. The site only reads; annotation runs
+from the CLI. <code>docker-compose.override.yml</code> is applied automatically in development —
+it bind-mounts the source and runs the dev server, so editing a file still reloads.</p>
+<p>To work outside the containers instead (the CLI, the test suite), Postgres is published on host
+port 5433:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">uv</span><span style="color:#9ECBFF"> sync</span></span>
+<span class="line"><span style="color:#B392F0">uv</span><span style="color:#9ECBFF"> run</span><span style="color:#9ECBFF"> oncomechanome</span><span style="color:#9ECBFF"> import</span><span style="color:#79B8FF"> --variant</span><span style="color:#9ECBFF"> BRAF:V600E</span><span style="color:#6A737D">   # Step 1, on the host</span></span>
+<span class="line"><span style="color:#B392F0">uv</span><span style="color:#9ECBFF"> run</span><span style="color:#9ECBFF"> pytest</span><span style="color:#9ECBFF"> tests/</span><span style="color:#6A737D">                          # uses a separate `oncomechanome_test` database</span></span></code></pre>
+<p><code>.env</code>:</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>OPENROUTER_API_KEY=&#x3C;...>                   # every model call</span></span>
+<span class="line"><span>POSTGRES_PASSWORD=&#x3C;...>                    # optional; defaults match docker-compose.yml</span></span></code></pre>
+<p>This site reads Postgres directly in its local build and a baked snapshot on GitHub Pages — see
+<a href="/docs/site-architecture">This site’s architecture</a>.</p>
+      
+      
+    </article>
+  </div>
+
+      </div>
+      <footer class="mt-14 border-t border-line pt-4.5 pb-7 text-sm text-ink-3">
+  <div class="flex flex-col gap-1 sm:flex-row sm:flex-wrap sm:items-baseline sm:gap-x-4">
+    <span>
+      Benoît de Witte ·
+      <a href="mailto:benoit.de.witte@ulb.be">benoit.de.witte@ulb.be</a>
+    </span>
+    <span>3BIO &amp; IRIBHM, Université libre de Bruxelles</span>
+    <span>Funded by F.R.S.-FNRS Télévie</span>
+  </div>
+</footer>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <link rel="icon" href="/favicon_bg.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="generator" content="Astro v7.1.4">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&family=Source+Code+Pro:wght@400;500;600&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <title>Step 2 — Annotate · OncoMechanome</title>
+  <link rel="stylesheet" href="/_astro/Layout.CHgzFCSo.css"></head>
+  <body class="min-h-screen">
+    <!-- Five destinations fit on one line, and the chain graph needs the full width: a header, not a
+         sidebar. On a phone the nav wraps under the logo instead of hiding behind a drawer. -->
+    <header class="border-b border-line bg-paper">
+      <div class="mx-auto flex max-w-[1440px] flex-wrap items-center gap-x-8 gap-y-3 px-4 py-3.5 sm:px-8 lg:px-14">
+        <a href="/" class="flex items-center gap-2.5 no-underline">
+          <img src="/favicon_black.svg" alt="" class="h-9 w-9">
+          <span class="font-display text-[19px] font-bold tracking-tight">OncoMechanome</span>
+        </a>
+        <nav aria-label="Main" class="order-3 flex w-full flex-wrap gap-1 sm:order-none sm:w-auto">
+          <a href="/" class="rounded-lg px-3 py-2 text-[15px] font-medium no-underline hover:bg-surface-2 hover:text-ink text-ink-2">
+                  Coverage
+                </a><a href="/genes" class="rounded-lg px-3 py-2 text-[15px] font-medium no-underline hover:bg-surface-2 hover:text-ink text-ink-2">
+                  Genes
+                </a><a href="/runs" class="rounded-lg px-3 py-2 text-[15px] font-medium no-underline hover:bg-surface-2 hover:text-ink text-ink-2">
+                  Runs
+                </a><a href="/stats" class="rounded-lg px-3 py-2 text-[15px] font-medium no-underline hover:bg-surface-2 hover:text-ink text-ink-2">
+                  Stats
+                </a><a href="/map" class="rounded-lg px-3 py-2 text-[15px] font-medium no-underline hover:bg-surface-2 hover:text-ink text-ink-2">
+                  Map
+                </a><a href="/docs" aria-current="page" class="rounded-lg px-3 py-2 text-[15px] font-medium no-underline hover:bg-surface-2 hover:text-ink bg-surface-2 font-semibold text-ink">
+                  Docs
+                </a>
+        </nav>
+        <div class="ml-auto w-full max-w-[300px] min-w-[200px] flex-1 sm:flex-none">
+          <style>astro-island,astro-slot,astro-static-slot{display:contents}</style><script>(()=>{var l=(n,t)=>{let i=async()=>{await(await n())()},e=typeof t.value=="object"?t.value:void 0,s={timeout:e==null?void 0:e.timeout};"requestIdleCallback"in window?window.requestIdleCallback(i,s):setTimeout(i,s.timeout||200)};(self.Astro||(self.Astro={})).idle=l;window.dispatchEvent(new Event("astro:idle"));})();</script><script>(()=>{var g=Object.defineProperty;var w=(a,s,c)=>s in a?g(a,s,{enumerable:!0,configurable:!0,writable:!0,value:c}):a[s]=c;var l=(a,s,c)=>w(a,typeof s!="symbol"?s+"":s,c);var E=new Set(["__proto__","constructor","prototype"]);{let a={0:t=>y(t),1:t=>c(t),2:t=>new RegExp(t),3:t=>new Date(t),4:t=>new Map(c(t)),5:t=>new Set(c(t)),6:t=>BigInt(t),7:t=>new URL(t),8:t=>new Uint8Array(t),9:t=>new Uint16Array(t),10:t=>new Uint32Array(t),11:t=>Number.POSITIVE_INFINITY*t},s=t=>{let[p,e]=t;return p in a?a[p](e):void 0},c=t=>t.map(s),y=t=>typeof t!="object"||t===null?t:Object.fromEntries(Object.entries(t).map(([p,e])=>[p,s(e)]));class f extends HTMLElement{constructor(){super(...arguments);l(this,"Component");l(this,"hydrator");l(this,"hydrate",async()=>{var b;if(!this.hydrator||!this.isConnected)return;let e=(b=this.parentElement)==null?void 0:b.closest("astro-island[ssr]");if(e){e.addEventListener("astro:hydrate",this.hydrate,{once:!0});return}let r=this.querySelectorAll("astro-slot"),n={},d=this.querySelectorAll("template[data-astro-template]");for(let o of d){let i=o.closest(this.tagName);i!=null&&i.isSameNode(this)&&(n[o.getAttribute("data-astro-template")||"default"]=o.innerHTML,o.remove())}for(let o of r){let i=o.closest(this.tagName);i!=null&&i.isSameNode(this)&&(n[o.getAttribute("name")||"default"]=o.innerHTML)}let u;try{u=this.hasAttribute("props")?y(JSON.parse(this.getAttribute("props"))):{}}catch(o){let i=this.getAttribute("component-url")||"<unknown>",v=this.getAttribute("component-export");throw v&&(i+=` (export ${v})`),console.error(`[hydrate] Error parsing props for component ${i}`,this.getAttribute("props"),o),o}let h;await this.hydrator(this)(this.Component,u,n,{client:this.getAttribute("client")}),this.removeAttribute("ssr"),this.dispatchEvent(new CustomEvent("astro:hydrate"))});l(this,"unmount",()=>{this.isConnected||this.dispatchEvent(new CustomEvent("astro:unmount"))})}disconnectedCallback(){document.removeEventListener("astro:after-swap",this.unmount),document.addEventListener("astro:after-swap",this.unmount,{once:!0})}connectedCallback(){if(!this.hasAttribute("await-children")||document.readyState==="interactive"||document.readyState==="complete")this.childrenConnectedCallback();else{let e=()=>{document.removeEventListener("DOMContentLoaded",e),r.disconnect(),this.childrenConnectedCallback()},r=new MutationObserver(()=>{var n;((n=this.lastChild)==null?void 0:n.nodeType)===Node.COMMENT_NODE&&this.lastChild.nodeValue==="astro:end"&&(this.lastChild.remove(),e())});r.observe(this,{childList:!0}),document.addEventListener("DOMContentLoaded",e)}}async childrenConnectedCallback(){let e=this.getAttribute("before-hydration-url");e&&await import(e),this.start()}getRetryImportUrl(e){let r=new URL(e,document.baseURI);return r.searchParams.set("astro-retry",Date.now().toString()),r.toString()}async importWithRetry(e){try{return await import(e)}catch(r){return await new Promise(n=>setTimeout(n,1e3)),import(this.getRetryImportUrl(e))}}handleHydrationError(e){let r=this.getAttribute("component-url"),n=new CustomEvent("astro:hydration-error",{cancelable:!0,bubbles:!0,composed:!0,detail:{error:e,componentUrl:r}});this.dispatchEvent(n)&&console.error(`[astro-island] Error hydrating ${r}`,e)}async start(){let e=JSON.parse(this.getAttribute("opts")),r=this.getAttribute("client");if(Astro[r]===void 0){window.addEventListener(`astro:${r}`,()=>this.start(),{once:!0});return}try{await Astro[r](async()=>{let n=this.getAttribute("renderer-url");try{let[d,{default:u}]=await Promise.all([this.importWithRetry(this.getAttribute("component-url")),n?this.importWithRetry(n):Promise.resolve({default:()=>()=>{}})]),h=this.getAttribute("component-export")||"default";if(h.includes(".")){this.Component=d;for(let m of h.split(".")){if(E.has(m)||!this.Component||typeof this.Component!="object"&&typeof this.Component!="function"||!Object.hasOwn(this.Component,m))throw new Error(`Invalid component export path: ${h}`);this.Component=this.Component[m]}}else{if(E.has(h))throw new Error(`Invalid component export path: ${h}`);this.Component=d[h]}return this.hydrator=u,this.hydrate}catch(d){return this.handleHydrationError(d),()=>{}}},e,this)}catch(n){this.handleHydrationError(n)}}attributeChangedCallback(){this.hydrate()}}l(f,"observedAttributes",["props"]),customElements.get("astro-island")||customElements.define("astro-island",f)}})();</script><astro-island uid="1Rj1rM" component-url="/_astro/SiteSearch.ClZyH2g3.js" component-export="default" renderer-url="/_astro/client.svelte.C-yeAsP6.js" props="{&quot;base&quot;:[0,&quot;/&quot;]}" ssr client="idle" opts="{&quot;name&quot;:&quot;SiteSearch&quot;,&quot;value&quot;:true}" await-children><!--[--><div class="relative"><input value="" type="search" placeholder="BRAF V600E…   Ctrl K" aria-label="Search a gene or variant" class="min-h-10 w-full rounded-lg border border-slate-300 bg-white px-3 text-[15px]"/> <!--[-1--><!--]--></div><!--]--><!--astro:end--></astro-island>
+        </div>
+      </div>
+      <p class="border-t border-line bg-surface px-4 py-1.5 text-center text-sm text-ink-2 sm:px-8 lg:px-14">
+            Read-only snapshot: no review actions.
+          </p>
+    </header>
+
+    <main class="mx-auto flex max-w-[1440px] min-w-0 flex-col px-4 py-8 sm:px-8 lg:px-14">
+      <h1 class="mb-6 font-display text-3xl font-semibold tracking-tight sm:text-4xl">Step 2 — Annotate</h1>
+      <div class="min-w-0 flex-1">
+        
+  <div class="flex flex-col gap-6 lg:flex-row lg:gap-8">
+    <nav class="text-sm lg:w-48 lg:shrink-0">
+      <ul class="flex flex-wrap gap-1 lg:block lg:space-y-1">
+        <li>
+              <a href="/docs/overview" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Overview
+              </a>
+            </li><li>
+              <a href="/docs/step1-input" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Step 1 — Input
+              </a>
+            </li><li>
+              <a href="/docs/step2-annotate" class="block rounded px-2 py-1 bg-slate-100 font-medium">
+                Step 2 — Annotate
+              </a>
+            </li><li>
+              <a href="/docs/vocabulary" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Vocabulary
+              </a>
+            </li><li>
+              <a href="/docs/agreement" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Agreement
+              </a>
+            </li><li>
+              <a href="/docs/storage" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Storage
+              </a>
+            </li><li>
+              <a href="/docs/cli-reference" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                CLI reference
+              </a>
+            </li><li>
+              <a href="/docs/project-layout" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Project layout
+              </a>
+            </li><li>
+              <a href="/docs/site-architecture" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                This site&#39;s architecture
+              </a>
+            </li><li>
+              <a href="/docs/stats-metrics" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Stats page metrics
+              </a>
+            </li><li>
+              <a href="/docs/api" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Public API
+              </a>
+            </li>
+      </ul>
+    </nav>
+    <article class="prose prose-slate min-w-0 max-w-none prose-pre:overflow-x-auto">
+      <p>Step 2 turns a gene and a protein change into a mechanism chain. It runs five stages, of which only
+two involve a model.</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="plaintext"><code><span class="line"><span>gene + change ──> N annotators (independent, different vendors, one OpenRouter key)</span></span>
+<span class="line"><span>                    │</span></span>
+<span class="line"><span>                    ├──> deterministic validation ──> one repair attempt ──> drop and record</span></span>
+<span class="line"><span>                    │</span></span>
+<span class="line"><span>                    ├──> anonymisation ──> agreement on two axes</span></span>
+<span class="line"><span>                    │</span></span>
+<span class="line"><span>                    └──> arbiter (Gemini 3.1 Pro by default) ──> builds the final chain</span></span></code></pre>
+<h2 id="what-an-annotator-is-shown">What an annotator is shown</h2>
+<p>The gene and the protein change, and nothing else — <code>prompts.variant_input</code>, applied inside
+<code>prompts.build</code>, the single place a prompt is assembled. No curated description, no functional or
+structural annotation: see <a href="/docs/step1-input">Step 1</a> for why, and <code>tests/test_prompt_input.py</code> for
+the check that keeps it true.</p>
+<h2 id="two-calls-per-annotator">Two calls per annotator</h2>
+<p>Constrained decoding costs reasoning quality, and the free-text <code>note</code>, <code>wild_type_behaviour</code> and
+<code>substitution_effect</code> fields are among the most valuable parts of the dataset. So each annotator is
+called twice:</p>
+<ol>
+<li><strong>unconstrained</strong> — the model reasons and cites, with no schema imposed;</li>
+<li><strong>structuring</strong> — a cheap call converting its own answer to the schema, made only when the
+answer is not already a JSON object of the right shape. An annotator that wrote its answer as
+JSON keeps it word for word and goes straight to the gate, exactly as the arbiter does.</li>
+</ol>
+<p>A third call happens only if validation fails (below). The arbiter gets that same single attempt:
+without it a single broken rule ended the variant outright — no arbitration row, the call paid for and
+discarded — because the arbiter had only ever had one call where the panel had three.</p>
+<p>Calls 2 and 3 are made by a <strong>converter</strong> (<code>--converter</code>, <code>google/gemini-3.7-flash</code> by default),
+not by the annotator itself. They ask for a transcription, and a large reasoning model answers a
+transcription by reasoning: one arm spent its whole 16k output budget thinking about a format change
+and was truncated before writing anything, at $0.18 for nothing. It also makes the conversion a
+constant across the panel, so a difference between two annotators is a difference in what they said
+rather than in how well each writes JSON. The cost is that the stored answer is no longer written by
+the arm it is attributed to, and the gate no longer measures whether a model can satisfy the rules
+once shown which one it broke — <code>--no-converter</code> restores both, and is the only way to compare
+against a run made before this existed.</p>
+<p>Since v0.2.1 the conversion is skipped whenever the annotator already wrote its answer as JSON. A
+transcription is a chance to corrupt, and one did: held to the schema by constrained decoding, the
+converter met an uncovered answer with an empty graph, which the schema of the time refused, and
+invented a step to fill it — “Placeholder step to satisfy the requirement”, citing PMID:12345678 —
+which the gate passed as valid. <code>--annotator-always-convert</code> sends every answer through the
+converter again, for a comparison whose arms must all be written into the schema by one hand.</p>
+<p>The prompt is identical for both calls, and identical across models: a difference between two
+annotators’ answers is a difference between the models, never between what they were asked.</p>
+<p>This used to be forced as much as chosen. Gemini rejects a request carrying both <code>response_schema</code>
+and the <code>google_search</code> tool, so a searching call <em>could not</em> be constrained there, and the drop had
+to be recorded in <code>unsupported</code> rather than silently applied. Routing the search through
+OpenRouter’s <code>web</code> plugin — pinned to Perplexity, which injects its results into the prompt instead of
+calling a tool — removes the conflict on every model. The two-call split stays because the reason it
+was chosen still holds: constrained decoding costs reasoning quality, and the free-text fields are
+among the most valuable in the dataset.</p>
+<h2 id="how-the-panel-searches">How the panel searches</h2>
+<p>The web plugin this pipeline reaches search through is <strong>retrieval, not a tool</strong>: OpenRouter runs
+the search itself before the model is invoked, injects the results into the prompt, and derives the
+query from the <strong>last user message</strong> — from nothing else, and in particular not from the system
+prompt, where the variant is named.</p>
+<p>That is easy to get wrong in a way nothing reports. Bolting the plugin onto each annotator’s own
+call, whose user message is the fixed instruction <code>Annotate this variant.</code>, searches the web for
+that sentence: an early version of this repo did exactly that and was handed Python’s
+<code>typing.Final</code> documentation, on every variant, 1380 times, at one search fee per annotator. It also
+re-ran the search once per panel member, so the arms differed in what evidence they happened to
+receive before they differed in what they concluded — a confound sitting on the axis the dataset
+exists to measure.</p>
+<p><code>--search-mode</code> therefore picks how a run searches, and the modes differ in who writes the query:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>mode</th><th>who searches</th><th>what the panel reads</th></tr></thead><tbody><tr><td><code>shared</code></td><td>OncoMechanome, once per variant</td><td>the same corpus for every annotator</td></tr><tr><td><code>autonomous</code> <em>(default)</em></td><td>each annotator, through a tool loop</td><td>what it found itself</td></tr><tr><td><code>off</code></td><td>nobody</td><td>its own knowledge</td></tr></tbody></table>
+<p><strong><code>shared</code></strong> builds the query from the gene and the change — <code>PPP2R1A R183W — molecular mechanism of this substitution.</code> — runs one search, and gives the results to every annotator and to the arbiter. One
+fee per variant instead of N, and the panel differs only in how it reads a fixed corpus.</p>
+<p><strong><code>autonomous</code></strong> gives each annotator — and the arbiter — OpenRouter’s <code>openrouter:web_search</code>
+server tool. The model writes its own queries, OpenRouter runs them and injects the results, and
+the whole exchange happens inside one request: there is no client-side loop. This is the mode where
+a model can dig: read a result, notice the mechanism is disputed, go and find the paper that
+disputes it. It costs a fee per query per model, and the arms differ in evidence again —
+deliberately, because <em>finding the right paper</em> is then part of what is being compared.</p>
+<p>Three things about it are worth knowing before choosing it.</p>
+<p><em>The query text is lost.</em> OpenRouter reports how many searches ran, in
+<code>usage.server_tool_use_details</code>, and never their wording. An autonomous run records how often each
+arm dug and never with what words.</p>
+<p><em>No search limit by default.</em> Neither <code>max_uses</code> nor <code>max_results</code> is sent unless you pass
+<code>--max-searches</code> / <code>--max-search-uses</code>. <em><code>--max-searches</code> is a budget, not a ceiling:</em> it is sent as the tool’s <code>max_uses</code>, and it has been
+measured being exceeded: on the first real run <code>claude-haiku-4.5</code> made 6 searches under
+<code>max_uses: 3</code> while <code>gemini-3.7-flash</code> stopped at 2. Watch <code>retrieval.n_queries</code>, which records
+what actually happened.</p>
+<p><em>A searching call cannot be held to a schema.</em> A request carrying both the server tool and
+<code>response_format</code> is accepted, the search runs, and the schema is silently ignored — the answer
+comes back as prose. Measured on <code>gemini-3.7-flash</code>, <code>claude-haiku-4.5</code>, <code>claude-opus-5</code> and
+<code>gpt-5.1</code>: all four searched, none honoured the schema. <code>ModelRequest.resolved()</code> refuses the
+combination outright, because nothing downstream can tell it apart from a model that wrote bad
+JSON. The panel is unaffected — its searching call is unconstrained by design — but the arbiter is
+asked for the schema in its prompt instead, and what it writes goes through the converter only when
+it is not a usable JSON object.</p>
+<p><em>And it cannot be batched.</em> OpenRouter’s Batch API rejects the server tool: the submission is
+accepted and the batch then fails whole, with “OpenRouter-orchestrated web search is not yet
+supported on the Batch API; remove it and resubmit, or use the sync API.” So the half price on the
+run’s most expensive call is not available while the panel searches for itself.</p>
+<p>Either way the search itself is carried by a cheap <code>--searcher</code> model, never by a panel member:
+nothing the searcher writes reaches a prompt. What travels is the <code>url_citation</code> annotations — the
+title, the URL and the engine’s extract. Its own summary is stored for audit and shown to no one,
+because a cheap model’s reading of the sources, injected identically into all N prompts, would sit
+upstream of the N readings the run is trying to compare.</p>
+<p>Every search lands in the <code>retrieval</code> table with its query, its documents and what it cost — with
+<code>model</code> NULL for a shared search and set to the annotator that asked for an autonomous one. That
+column is the audit: a run whose retrieval rows are all NULL is one where the panel provably read
+the same evidence. Search spend stays on those rows and is never folded into an annotation’s cost,
+since a shared search belongs to no single arm; <code>oncomechanome cost</code> reports it as its own line.</p>
+<h2 id="the-deterministic-gate">The deterministic gate</h2>
+<p>No model runs here. Constrained decoding guarantees shape, never sense, so <code>oncomechanome/chain/ schemas.py</code> checks on the decoded object what no JSON Schema can express:</p>
+<ul>
+<li>acyclicity, and reachability of every step from a root;</li>
+<li>a slot value belongs to the label carrying it, and every slot that label declares is filled;</li>
+<li><strong>one value per slot</strong> — a step bundling several partners is refused, and the repair round is
+asked to split it into one step per partner;</li>
+<li>a <code>quantity</code> carries a value or a fold change, and only on a label that takes one;</li>
+<li>coverage consistency — <code>covered: false</code> must say what the vocabulary misses.</li>
+</ul>
+<p>Before that, <code>oncomechanome/chain/normalize.py</code> repairs the shapes a model invents when no schema was
+enforced — a <code>slots</code> mapping instead of a <code>slot_values</code> list, a single <code>evidence</code> object instead of
+a list, <code>from</code>/<code>to</code> instead of <code>from_step</code>/<code>to_step</code>, a prose citation instead of an identifier
+(on the evidence and on the quantity) — and <strong>reports every repair</strong>.</p>
+<p>That report is a result, not bookkeeping. A coerced answer is not a clean one, which is why an
+answer’s status is one of:</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Status</th><th>Meaning</th></tr></thead><tbody><tr><td><code>valid</code></td><td>passed as written</td></tr><tr><td><code>repaired</code></td><td>passed after normalisation, with every repair listed</td></tr><tr><td><code>invalid</code></td><td>failed the rules; the failing conditions are quoted back in the repair prompt</td></tr><tr><td><code>dropped</code></td><td>failed again after its one repair attempt — recorded, never silently discarded</td></tr><tr><td><code>error</code></td><td>the call itself failed; <strong>not</strong> counted as disagreement</td></tr></tbody></table>
+<p>The rate at which each model produces a valid annotation is a measurement. Collapsing <em>well-formed</em>
+and <em>well-formed after we fixed it</em> would destroy it.</p>
+<h2 id="anonymisation">Anonymisation</h2>
+<p>Valid answers are relabelled <code>candidate_1 … candidate_N</code>, shuffled per variant from a seed derived
+from the run and the variant. The arbiter is never told which model wrote which, so it weighs the
+arguments rather than the author — an arbiter told one answer came from the largest model tends to
+defer to it, which would make the panel decorative.</p>
+<p>The mapping is stored. Candidate labels are shuffled per variant, so <code>candidate_2</code> is a different
+model on the next one: they are a display handle, and per-annotator statistics group by model.</p>
+<h2 id="the-arbiter">The arbiter</h2>
+<p>The arbiter <strong>builds</strong> the final chain; it does not pick one. It may merge branches from different
+candidates, reorder steps where a candidate had the causality backwards, drop a step whose evidence
+does not support it, add a step none of them proposed — and reject them all, returning
+<code>covered: false</code>. It is held to the standard it judges: every step in its graph carries its own
+source and quote.</p>
+<p>Candidates are <strong>not votes</strong>. Duplicates are kept on purpose, because a second citation set is not
+redundant with the first, and a claim repeated three times without a source is worth no more than
+the same claim made once. Unanimity is exactly the failure mode correlated errors produce — three
+models can be confidently and identically wrong, often from a shared secondary source. When the
+candidates agree and the evidence does not support them, the arbiter departs from them and sets
+<code>overturned_unanimous</code>. That rate is reported as a result.</p>
+<p>Each step records <code>supported_by</code>: the candidates whose answers support it, empty when the arbiter
+added it on its own evidence. That empty case is the most interesting cell in the dataset — it is
+where the arbiter went beyond every annotator and its own citation has to carry the claim.</p>
+<h2 id="the-arbiters-budget">The arbiter’s budget</h2>
+<p>Unconstrained by default: no reasoning effort is sent at all and the model decides for itself. It
+is never derived from how well the panel <a href="/docs/agreement">agreed</a>: that would make the compute of
+the call that matters most depend on how well the <em>other</em> models happened to concur.</p>
+<p><code>--arbiter-effort low|medium|high</code> caps it deliberately, which is worth doing when two arms of a
+comparison should think for the same length.</p>
+<h2 id="running-it">Running it</h2>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">uv</span><span style="color:#9ECBFF"> run</span><span style="color:#9ECBFF"> oncomechanome</span><span style="color:#9ECBFF"> annotate</span><span style="color:#79B8FF"> --genes</span><span style="color:#9ECBFF"> PPP2R1A</span><span style="color:#79B8FF"> --run-label</span><span style="color:#9ECBFF"> first-pass</span></span>
+<span class="line"><span style="color:#B392F0">uv</span><span style="color:#9ECBFF"> run</span><span style="color:#9ECBFF"> oncomechanome</span><span style="color:#9ECBFF"> annotate</span><span style="color:#79B8FF"> --genes</span><span style="color:#9ECBFF"> PPP2R1A</span><span style="color:#79B8FF"> --panel</span><span style="color:#9ECBFF"> anthropic/claude-opus-5,openai/gpt-5.6-sol,google/gemini-3.1-pro-preview</span></span>
+<span class="line"><span style="color:#B392F0">uv</span><span style="color:#9ECBFF"> run</span><span style="color:#9ECBFF"> oncomechanome</span><span style="color:#9ECBFF"> annotate</span><span style="color:#79B8FF"> --genes</span><span style="color:#9ECBFF"> PPP2R1A</span><span style="color:#79B8FF"> --arbiter-effort</span><span style="color:#9ECBFF"> medium</span><span style="color:#79B8FF"> --run-label</span><span style="color:#9ECBFF"> capped</span></span></code></pre>
+<p>Every call is live by default. <code>--batch</code> sends the cheap structuring call and the repair attempt
+through OpenRouter’s Batch API instead — half price, one submission per model — while the
+annotator’s searching call and the arbiter’s stay live, since the Batch API refuses the search tool.
+It is off by default because the saving is cents per variant and the completion window, stated as
+24 hours, was observed taking 67. Every
+response is cached content-addressed on the canonical request, so a re-run after a crash re-pays
+only for the calls that had not completed, whichever transport carried them.</p>
+<p>See the <a href="/docs/cli-reference">CLI reference</a> for the full option list.</p>
+      
+      
+    </article>
+  </div>
+
+      </div>
+      <footer class="mt-14 border-t border-line pt-4.5 pb-7 text-sm text-ink-3">
+  <div class="flex flex-col gap-1 sm:flex-row sm:flex-wrap sm:items-baseline sm:gap-x-4">
+    <span>
+      Benoît de Witte ·
+      <a href="mailto:benoit.de.witte@ulb.be">benoit.de.witte@ulb.be</a>
+    </span>
+    <span>3BIO &amp; IRIBHM, Université libre de Bruxelles</span>
+    <span>Funded by F.R.S.-FNRS Télévie</span>
+  </div>
+</footer>
+    </main>
+  </body>
+</html>

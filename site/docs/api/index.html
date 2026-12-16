@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <link rel="icon" href="/favicon_bg.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="generator" content="Astro v7.1.4">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&family=Source+Code+Pro:wght@400;500;600&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <title>Public API · OncoMechanome</title>
+  <link rel="stylesheet" href="/_astro/Layout.CHgzFCSo.css"></head>
+  <body class="min-h-screen">
+    <!-- Five destinations fit on one line, and the chain graph needs the full width: a header, not a
+         sidebar. On a phone the nav wraps under the logo instead of hiding behind a drawer. -->
+    <header class="border-b border-line bg-paper">
+      <div class="mx-auto flex max-w-[1440px] flex-wrap items-center gap-x-8 gap-y-3 px-4 py-3.5 sm:px-8 lg:px-14">
+        <a href="/" class="flex items-center gap-2.5 no-underline">
+          <img src="/favicon_black.svg" alt="" class="h-9 w-9">
+          <span class="font-display text-[19px] font-bold tracking-tight">OncoMechanome</span>
+        </a>
+        <nav aria-label="Main" class="order-3 flex w-full flex-wrap gap-1 sm:order-none sm:w-auto">
+          <a href="/" class="rounded-lg px-3 py-2 text-[15px] font-medium no-underline hover:bg-surface-2 hover:text-ink text-ink-2">
+                  Coverage
+                </a><a href="/genes" class="rounded-lg px-3 py-2 text-[15px] font-medium no-underline hover:bg-surface-2 hover:text-ink text-ink-2">
+                  Genes
+                </a><a href="/runs" class="rounded-lg px-3 py-2 text-[15px] font-medium no-underline hover:bg-surface-2 hover:text-ink text-ink-2">
+                  Runs
+                </a><a href="/stats" class="rounded-lg px-3 py-2 text-[15px] font-medium no-underline hover:bg-surface-2 hover:text-ink text-ink-2">
+                  Stats
+                </a><a href="/map" class="rounded-lg px-3 py-2 text-[15px] font-medium no-underline hover:bg-surface-2 hover:text-ink text-ink-2">
+                  Map
+                </a><a href="/docs" aria-current="page" class="rounded-lg px-3 py-2 text-[15px] font-medium no-underline hover:bg-surface-2 hover:text-ink bg-surface-2 font-semibold text-ink">
+                  Docs
+                </a>
+        </nav>
+        <div class="ml-auto w-full max-w-[300px] min-w-[200px] flex-1 sm:flex-none">
+          <style>astro-island,astro-slot,astro-static-slot{display:contents}</style><script>(()=>{var l=(n,t)=>{let i=async()=>{await(await n())()},e=typeof t.value=="object"?t.value:void 0,s={timeout:e==null?void 0:e.timeout};"requestIdleCallback"in window?window.requestIdleCallback(i,s):setTimeout(i,s.timeout||200)};(self.Astro||(self.Astro={})).idle=l;window.dispatchEvent(new Event("astro:idle"));})();</script><script>(()=>{var g=Object.defineProperty;var w=(a,s,c)=>s in a?g(a,s,{enumerable:!0,configurable:!0,writable:!0,value:c}):a[s]=c;var l=(a,s,c)=>w(a,typeof s!="symbol"?s+"":s,c);var E=new Set(["__proto__","constructor","prototype"]);{let a={0:t=>y(t),1:t=>c(t),2:t=>new RegExp(t),3:t=>new Date(t),4:t=>new Map(c(t)),5:t=>new Set(c(t)),6:t=>BigInt(t),7:t=>new URL(t),8:t=>new Uint8Array(t),9:t=>new Uint16Array(t),10:t=>new Uint32Array(t),11:t=>Number.POSITIVE_INFINITY*t},s=t=>{let[p,e]=t;return p in a?a[p](e):void 0},c=t=>t.map(s),y=t=>typeof t!="object"||t===null?t:Object.fromEntries(Object.entries(t).map(([p,e])=>[p,s(e)]));class f extends HTMLElement{constructor(){super(...arguments);l(this,"Component");l(this,"hydrator");l(this,"hydrate",async()=>{var b;if(!this.hydrator||!this.isConnected)return;let e=(b=this.parentElement)==null?void 0:b.closest("astro-island[ssr]");if(e){e.addEventListener("astro:hydrate",this.hydrate,{once:!0});return}let r=this.querySelectorAll("astro-slot"),n={},d=this.querySelectorAll("template[data-astro-template]");for(let o of d){let i=o.closest(this.tagName);i!=null&&i.isSameNode(this)&&(n[o.getAttribute("data-astro-template")||"default"]=o.innerHTML,o.remove())}for(let o of r){let i=o.closest(this.tagName);i!=null&&i.isSameNode(this)&&(n[o.getAttribute("name")||"default"]=o.innerHTML)}let u;try{u=this.hasAttribute("props")?y(JSON.parse(this.getAttribute("props"))):{}}catch(o){let i=this.getAttribute("component-url")||"<unknown>",v=this.getAttribute("component-export");throw v&&(i+=` (export ${v})`),console.error(`[hydrate] Error parsing props for component ${i}`,this.getAttribute("props"),o),o}let h;await this.hydrator(this)(this.Component,u,n,{client:this.getAttribute("client")}),this.removeAttribute("ssr"),this.dispatchEvent(new CustomEvent("astro:hydrate"))});l(this,"unmount",()=>{this.isConnected||this.dispatchEvent(new CustomEvent("astro:unmount"))})}disconnectedCallback(){document.removeEventListener("astro:after-swap",this.unmount),document.addEventListener("astro:after-swap",this.unmount,{once:!0})}connectedCallback(){if(!this.hasAttribute("await-children")||document.readyState==="interactive"||document.readyState==="complete")this.childrenConnectedCallback();else{let e=()=>{document.removeEventListener("DOMContentLoaded",e),r.disconnect(),this.childrenConnectedCallback()},r=new MutationObserver(()=>{var n;((n=this.lastChild)==null?void 0:n.nodeType)===Node.COMMENT_NODE&&this.lastChild.nodeValue==="astro:end"&&(this.lastChild.remove(),e())});r.observe(this,{childList:!0}),document.addEventListener("DOMContentLoaded",e)}}async childrenConnectedCallback(){let e=this.getAttribute("before-hydration-url");e&&await import(e),this.start()}getRetryImportUrl(e){let r=new URL(e,document.baseURI);return r.searchParams.set("astro-retry",Date.now().toString()),r.toString()}async importWithRetry(e){try{return await import(e)}catch(r){return await new Promise(n=>setTimeout(n,1e3)),import(this.getRetryImportUrl(e))}}handleHydrationError(e){let r=this.getAttribute("component-url"),n=new CustomEvent("astro:hydration-error",{cancelable:!0,bubbles:!0,composed:!0,detail:{error:e,componentUrl:r}});this.dispatchEvent(n)&&console.error(`[astro-island] Error hydrating ${r}`,e)}async start(){let e=JSON.parse(this.getAttribute("opts")),r=this.getAttribute("client");if(Astro[r]===void 0){window.addEventListener(`astro:${r}`,()=>this.start(),{once:!0});return}try{await Astro[r](async()=>{let n=this.getAttribute("renderer-url");try{let[d,{default:u}]=await Promise.all([this.importWithRetry(this.getAttribute("component-url")),n?this.importWithRetry(n):Promise.resolve({default:()=>()=>{}})]),h=this.getAttribute("component-export")||"default";if(h.includes(".")){this.Component=d;for(let m of h.split(".")){if(E.has(m)||!this.Component||typeof this.Component!="object"&&typeof this.Component!="function"||!Object.hasOwn(this.Component,m))throw new Error(`Invalid component export path: ${h}`);this.Component=this.Component[m]}}else{if(E.has(h))throw new Error(`Invalid component export path: ${h}`);this.Component=d[h]}return this.hydrator=u,this.hydrate}catch(d){return this.handleHydrationError(d),()=>{}}},e,this)}catch(n){this.handleHydrationError(n)}}attributeChangedCallback(){this.hydrate()}}l(f,"observedAttributes",["props"]),customElements.get("astro-island")||customElements.define("astro-island",f)}})();</script><astro-island uid="1Rj1rM" component-url="/_astro/SiteSearch.ClZyH2g3.js" component-export="default" renderer-url="/_astro/client.svelte.C-yeAsP6.js" props="{&quot;base&quot;:[0,&quot;/&quot;]}" ssr client="idle" opts="{&quot;name&quot;:&quot;SiteSearch&quot;,&quot;value&quot;:true}" await-children><!--[--><div class="relative"><input value="" type="search" placeholder="BRAF V600E…   Ctrl K" aria-label="Search a gene or variant" class="min-h-10 w-full rounded-lg border border-slate-300 bg-white px-3 text-[15px]"/> <!--[-1--><!--]--></div><!--]--><!--astro:end--></astro-island>
+        </div>
+      </div>
+      <p class="border-t border-line bg-surface px-4 py-1.5 text-center text-sm text-ink-2 sm:px-8 lg:px-14">
+            Read-only snapshot: no review actions.
+          </p>
+    </header>
+
+    <main class="mx-auto flex max-w-[1440px] min-w-0 flex-col px-4 py-8 sm:px-8 lg:px-14">
+      <h1 class="mb-6 font-display text-3xl font-semibold tracking-tight sm:text-4xl">Public API</h1>
+      <div class="min-w-0 flex-1">
+        
+  <div class="flex flex-col gap-6 lg:flex-row lg:gap-8">
+    <nav class="text-sm lg:w-48 lg:shrink-0">
+      <ul class="flex flex-wrap gap-1 lg:block lg:space-y-1">
+        <li>
+              <a href="/docs/overview" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Overview
+              </a>
+            </li><li>
+              <a href="/docs/step1-input" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Step 1 — Input
+              </a>
+            </li><li>
+              <a href="/docs/step2-annotate" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Step 2 — Annotate
+              </a>
+            </li><li>
+              <a href="/docs/vocabulary" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Vocabulary
+              </a>
+            </li><li>
+              <a href="/docs/agreement" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Agreement
+              </a>
+            </li><li>
+              <a href="/docs/storage" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Storage
+              </a>
+            </li><li>
+              <a href="/docs/cli-reference" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                CLI reference
+              </a>
+            </li><li>
+              <a href="/docs/project-layout" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Project layout
+              </a>
+            </li><li>
+              <a href="/docs/site-architecture" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                This site&#39;s architecture
+              </a>
+            </li><li>
+              <a href="/docs/stats-metrics" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Stats page metrics
+              </a>
+            </li><li>
+              <a href="/docs/api" class="block rounded px-2 py-1 bg-slate-100 font-medium">
+                Public API
+              </a>
+            </li>
+      </ul>
+    </nav>
+    <article class="prose prose-slate min-w-0 max-w-none prose-pre:overflow-x-auto">
+      <p>The API returns the arbiter’s final chain for a variant or for every variant of a gene. It is
+read-only, needs no key, and answers JSON with <code>Access-Control-Allow-Origin: *</code>. Responses may be
+cached for five minutes.</p>
+<p>The machine-readable description is at <a href="/api/v1/openapi.json"><code>/api/v1/openapi.json</code></a> (OpenAPI
+3.1). It includes the full schema of the chain.</p>
+<p>The API exists on the server deployment only. The static GitHub Pages build has no database
+behind it and serves none of these routes.</p>
+<h2 id="routes">Routes</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Route</th><th>Returns</th></tr></thead><tbody><tr><td><code>GET /api/v1/genes</code></td><td>every available variant, by gene, with the contracts it is available under</td></tr><tr><td><code>GET /api/v1/variants/{gene}/{change}</code></td><td>the chain for one variant</td></tr><tr><td><code>GET /api/v1/variants/{gene}/{change}/report.pdf</code></td><td>the same chain as a PDF report</td></tr><tr><td><code>GET /api/v1/genes/{gene}</code></td><td>the chain for every arbitrated variant of a gene</td></tr><tr><td><code>GET /api/v1/contracts</code></td><td>every annotation contract, newest first</td></tr><tr><td><code>GET /api/v1/openapi.json</code></td><td>this API’s OpenAPI description</td></tr></tbody></table>
+<p><code>{gene}</code> is a gene symbol, case-insensitive. <code>{change}</code> is the protein change: <code>V600E</code>, <code>p.V600E</code>
+and <code>p.Val600Glu</code> name the same variant.</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">curl</span><span style="color:#9ECBFF"> https://</span><span style="color:#F97583">&#x3C;</span><span style="color:#9ECBFF">hos</span><span style="color:#E1E4E8">t</span><span style="color:#F97583">></span><span style="color:#9ECBFF">/api/v1/genes</span></span>
+<span class="line"><span style="color:#B392F0">curl</span><span style="color:#9ECBFF"> "https://&#x3C;host>/api/v1/genes?contract=0.2.1"</span></span>
+<span class="line"><span style="color:#B392F0">curl</span><span style="color:#9ECBFF"> https://</span><span style="color:#F97583">&#x3C;</span><span style="color:#9ECBFF">hos</span><span style="color:#E1E4E8">t</span><span style="color:#F97583">></span><span style="color:#9ECBFF">/api/v1/variants/BRAF/V600E</span></span>
+<span class="line"><span style="color:#B392F0">curl</span><span style="color:#9ECBFF"> "https://&#x3C;host>/api/v1/genes/BRAF?contract=0.2.1"</span></span>
+<span class="line"><span style="color:#B392F0">curl</span><span style="color:#9ECBFF"> "https://&#x3C;host>/api/v1/variants/BRAF/V600E?contract=0.2.1&#x26;runs=all"</span></span></code></pre>
+<h2 id="pdf-report">PDF report</h2>
+<p><code>report.pdf</code> turns the chain of one run into a PDF. <code>?mode=light</code> (the default) gives the wild type,
+the effect of the substitution and the chain with each step’s label, sub-labels and target;
+<code>?mode=expanded</code> adds each step’s explanation, any measured quantity, and numbered references with
+links. It takes <code>contract</code> and <code>run</code> like the JSON route, but not <code>runs=all</code>: a report covers one
+run.</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="bash"><code><span class="line"><span style="color:#B392F0">curl</span><span style="color:#79B8FF"> -o</span><span style="color:#9ECBFF"> BRAF_V600E.pdf</span><span style="color:#9ECBFF"> "https://&#x3C;host>/api/v1/variants/BRAF/V600E/report.pdf?mode=expanded"</span></span></code></pre>
+<h2 id="what-is-available">What is available</h2>
+<p><code>GET /api/v1/genes</code> lists every variant the API can answer for: those with at least one successful
+arbitration. For each variant it gives the contracts it is available under, newest first, with the
+number of successful runs and the date of the last one, and <code>default_contract</code>, the contract a query
+without parameters returns. <code>?contract=0.2.1</code> keeps only the variants available under that contract;
+an unknown contract is a 404.</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="json"><code><span class="line"><span style="color:#E1E4E8">{</span></span>
+<span class="line"><span style="color:#79B8FF">  "api_version"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"v1"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">  "contract"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">null</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">  "n_genes"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">69</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">  "n_variants"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">242</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">  "genes"</span><span style="color:#E1E4E8">: [</span></span>
+<span class="line"><span style="color:#E1E4E8">    {</span></span>
+<span class="line"><span style="color:#79B8FF">      "gene"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"ABL1"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">      "variants"</span><span style="color:#E1E4E8">: [</span></span>
+<span class="line"><span style="color:#E1E4E8">        {</span></span>
+<span class="line"><span style="color:#79B8FF">          "protein_change"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"D276G"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">          "default_contract"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"0.2.1+rc2"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">          "contracts"</span><span style="color:#E1E4E8">: [</span></span>
+<span class="line"><span style="color:#E1E4E8">            { </span><span style="color:#79B8FF">"version"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"0.2.1+rc2"</span><span style="color:#E1E4E8">, </span><span style="color:#79B8FF">"tagged"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">false</span><span style="color:#E1E4E8">, </span><span style="color:#79B8FF">"n_runs"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">1</span><span style="color:#E1E4E8">, </span><span style="color:#79B8FF">"last_run_at"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"2026-09-29T18:04:17.664Z"</span><span style="color:#E1E4E8"> }</span></span>
+<span class="line"><span style="color:#E1E4E8">          ]</span></span>
+<span class="line"><span style="color:#E1E4E8">        }</span></span>
+<span class="line"><span style="color:#E1E4E8">      ]</span></span>
+<span class="line"><span style="color:#E1E4E8">    }</span></span>
+<span class="line"><span style="color:#E1E4E8">  ]</span></span>
+<span class="line"><span style="color:#E1E4E8">}</span></span></code></pre>
+<h2 id="choosing-the-run">Choosing the run</h2>
+<p>A variant can be annotated by several runs, under several contracts. A contract is one combination
+of vocabulary, prompts and scientific configuration, named after the release that made it (<code>0.2.1</code>).
+A run that used another combination under the same release belongs to <code>0.2.1+rc1</code>, <code>0.2.1+rc2</code>, and
+so on (see <a href="/docs/storage">Storage</a>).</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Query</th><th>Result</th></tr></thead><tbody><tr><td>none</td><td>the latest tagged contract (no <code>+rcN</code>) with a successful arbitration of the variant, and its latest successful run; if no tagged contract has one, the latest successful run of any contract</td></tr><tr><td><code>?contract=0.2.1</code></td><td>the latest successful run of that contract; 404 if it never arbitrated the variant</td></tr><tr><td><code>?contract=0.2.1&#x26;runs=all</code></td><td>every run of that contract, oldest first, failed arbitrations included</td></tr><tr><td><code>?runs=all</code></td><td>every run of the contract the default would pick, oldest first</td></tr><tr><td><code>?run=&#x3C;uuid></code></td><td>that run, whatever its arbitration’s status; cannot be combined with <code>contract</code> or <code>runs</code></td></tr></tbody></table>
+<p>On <code>/genes/{gene}</code> each variant is resolved on its own, so two variants can come from different runs
+or contracts. A variant with nothing matching the query is left out of the list.</p>
+<h2 id="response">Response</h2>
+<p>Every response carries <code>api_version</code>. A variant answers with its <code>results</code>, one per run, which is a
+single entry unless <code>runs=all</code>. A gene answers with <code>variants</code>, each holding its own <code>results</code>.</p>
+<pre class="astro-code github-dark" style="background-color:#24292e;color:#e1e4e8; overflow-x: auto;" tabindex="0" data-language="json"><code><span class="line"><span style="color:#E1E4E8">{</span></span>
+<span class="line"><span style="color:#79B8FF">  "api_version"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"v1"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">  "variant"</span><span style="color:#E1E4E8">: { </span><span style="color:#79B8FF">"gene"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"ABL1"</span><span style="color:#E1E4E8">, </span><span style="color:#79B8FF">"protein_change"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"V468F"</span><span style="color:#E1E4E8"> },</span></span>
+<span class="line"><span style="color:#79B8FF">  "results"</span><span style="color:#E1E4E8">: [</span></span>
+<span class="line"><span style="color:#E1E4E8">    {</span></span>
+<span class="line"><span style="color:#79B8FF">      "run"</span><span style="color:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#79B8FF">        "id"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"f25959a9-efaa-4286-b3c3-2a0c6c4005a2"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">        "started_at"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"2026-10-06T09:37:20.694Z"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">        "label"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"sample 100 seed landseer"</span></span>
+<span class="line"><span style="color:#E1E4E8">      },</span></span>
+<span class="line"><span style="color:#79B8FF">      "contract"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"0.2.1"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">      "arbiter"</span><span style="color:#E1E4E8">: { </span><span style="color:#79B8FF">"model"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"google/gemini-3.1-pro-preview"</span><span style="color:#E1E4E8">, </span><span style="color:#79B8FF">"status"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"valid"</span><span style="color:#E1E4E8"> },</span></span>
+<span class="line"><span style="color:#79B8FF">      "candidates"</span><span style="color:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#79B8FF">        "candidate_1"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"qwen/qwen3.8-max"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">        "candidate_2"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"openai/gpt-5.6-sol"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">        "candidate_3"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"anthropic/claude-opus-5"</span></span>
+<span class="line"><span style="color:#E1E4E8">      },</span></span>
+<span class="line"><span style="color:#79B8FF">      "rejected"</span><span style="color:#E1E4E8">: [],</span></span>
+<span class="line"><span style="color:#79B8FF">      "chain"</span><span style="color:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#79B8FF">        "gene"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"ABL1"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">        "protein_change"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"V468F"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">        "wild_type_behaviour"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"Native ABL1 isoform 1b is held in an autoinhibited state by ..."</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">        "substitution_effect"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"Phenylalanine replaces valine 468, a residue that lines the floor ..."</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">        "covered"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">true</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">        "uncovered_reason"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">null</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">        "overturned_unanimous"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">false</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">        "graph"</span><span style="color:#E1E4E8">: {</span></span>
+<span class="line"><span style="color:#79B8FF">          "steps"</span><span style="color:#E1E4E8">: [</span></span>
+<span class="line"><span style="color:#E1E4E8">            {</span></span>
+<span class="line"><span style="color:#79B8FF">              "id"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"s1"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">              "label"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"Decrease of binding affinity"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">              "slot_values"</span><span style="color:#E1E4E8">: [</span><span style="color:#9ECBFF">"with: other ligand"</span><span style="color:#E1E4E8">, </span><span style="color:#9ECBFF">"origin: exogenous"</span><span style="color:#E1E4E8">],</span></span>
+<span class="line"><span style="color:#79B8FF">              "target"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"asciminib"</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">              "note"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"The V468F substitution fills the base of the myristoyl pocket ..."</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">              "quantity"</span><span style="color:#E1E4E8">: </span><span style="color:#79B8FF">null</span><span style="color:#E1E4E8">,</span></span>
+<span class="line"><span style="color:#79B8FF">              "evidence"</span><span style="color:#E1E4E8">: [{ </span><span style="color:#79B8FF">"source"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"PMID:30927708"</span><span style="color:#E1E4E8"> }],</span></span>
+<span class="line"><span style="color:#79B8FF">              "supported_by"</span><span style="color:#E1E4E8">: [</span><span style="color:#9ECBFF">"candidate_1"</span><span style="color:#E1E4E8">, </span><span style="color:#9ECBFF">"candidate_2"</span><span style="color:#E1E4E8">, </span><span style="color:#9ECBFF">"candidate_3"</span><span style="color:#E1E4E8">]</span></span>
+<span class="line"><span style="color:#E1E4E8">            }</span></span>
+<span class="line"><span style="color:#E1E4E8">          ],</span></span>
+<span class="line"><span style="color:#79B8FF">          "edges"</span><span style="color:#E1E4E8">: [{ </span><span style="color:#79B8FF">"from_step"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"s1"</span><span style="color:#E1E4E8">, </span><span style="color:#79B8FF">"to_step"</span><span style="color:#E1E4E8">: </span><span style="color:#9ECBFF">"s2"</span><span style="color:#E1E4E8"> }]</span></span>
+<span class="line"><span style="color:#E1E4E8">        }</span></span>
+<span class="line"><span style="color:#E1E4E8">      }</span></span>
+<span class="line"><span style="color:#E1E4E8">    }</span></span>
+<span class="line"><span style="color:#E1E4E8">  ]</span></span>
+<span class="line"><span style="color:#E1E4E8">}</span></span></code></pre>
+<p>The example is shortened: one step and one edge out of several, and long texts cut.</p>
+<ul>
+<li><code>chain</code> is the arbiter’s answer. Its labels and slot values come from the vocabulary of the run’s
+contract. It is <code>null</code> when <code>arbiter.status</code> is anything other than <code>valid</code> or <code>repaired</code>.</li>
+<li><code>rejected</code> lists the candidates the arbiter dismissed in whole. <code>candidates</code> maps each candidate id
+used there and in <code>supported_by</code> to the annotator model that wrote it. A step with an empty
+<code>supported_by</code> was added by the arbiter itself.</li>
+<li>Evidence keeps its source identifier (PMID, PMCID, DOI or URL). The API does not return quotes
+from papers, the arbiter’s reasoning, or the annotators’ own answers.</li>
+</ul>
+<h2 id="errors">Errors</h2>
+<p>Errors are JSON: <code>{"api_version": "v1", "error": "&#x3C;message>"}</code>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Status</th><th>When</th></tr></thead><tbody><tr><td>400</td><td>a malformed run id, <code>run</code> combined with <code>contract</code> or <code>runs</code>, <code>runs</code> other than <code>all</code>, or an unknown parameter on <code>/genes</code></td></tr><tr><td>404</td><td>an unknown gene, variant or contract, or no arbitration matching the query: a contract or run that does not cover it, or, with no query, a variant whose arbitrations all failed</td></tr></tbody></table>
+<p>An arbitration that failed is not an error of the API. Asked for by <code>?run=</code>, it answers 200 with
+its status and <code>chain: null</code>.</p>
+      
+      
+    </article>
+  </div>
+
+      </div>
+      <footer class="mt-14 border-t border-line pt-4.5 pb-7 text-sm text-ink-3">
+  <div class="flex flex-col gap-1 sm:flex-row sm:flex-wrap sm:items-baseline sm:gap-x-4">
+    <span>
+      Benoît de Witte ·
+      <a href="mailto:benoit.de.witte@ulb.be">benoit.de.witte@ulb.be</a>
+    </span>
+    <span>3BIO &amp; IRIBHM, Université libre de Bruxelles</span>
+    <span>Funded by F.R.S.-FNRS Télévie</span>
+  </div>
+</footer>
+    </main>
+  </body>
+</html>

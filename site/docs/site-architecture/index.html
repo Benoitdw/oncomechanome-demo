@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <link rel="icon" href="/favicon_bg.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="generator" content="Astro v7.1.4">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&family=Source+Code+Pro:wght@400;500;600&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <title>This site&#39;s architecture · OncoMechanome</title>
+  <link rel="stylesheet" href="/_astro/Layout.CHgzFCSo.css"></head>
+  <body class="min-h-screen">
+    <!-- Five destinations fit on one line, and the chain graph needs the full width: a header, not a
+         sidebar. On a phone the nav wraps under the logo instead of hiding behind a drawer. -->
+    <header class="border-b border-line bg-paper">
+      <div class="mx-auto flex max-w-[1440px] flex-wrap items-center gap-x-8 gap-y-3 px-4 py-3.5 sm:px-8 lg:px-14">
+        <a href="/" class="flex items-center gap-2.5 no-underline">
+          <img src="/favicon_black.svg" alt="" class="h-9 w-9">
+          <span class="font-display text-[19px] font-bold tracking-tight">OncoMechanome</span>
+        </a>
+        <nav aria-label="Main" class="order-3 flex w-full flex-wrap gap-1 sm:order-none sm:w-auto">
+          <a href="/" class="rounded-lg px-3 py-2 text-[15px] font-medium no-underline hover:bg-surface-2 hover:text-ink text-ink-2">
+                  Coverage
+                </a><a href="/genes" class="rounded-lg px-3 py-2 text-[15px] font-medium no-underline hover:bg-surface-2 hover:text-ink text-ink-2">
+                  Genes
+                </a><a href="/runs" class="rounded-lg px-3 py-2 text-[15px] font-medium no-underline hover:bg-surface-2 hover:text-ink text-ink-2">
+                  Runs
+                </a><a href="/stats" class="rounded-lg px-3 py-2 text-[15px] font-medium no-underline hover:bg-surface-2 hover:text-ink text-ink-2">
+                  Stats
+                </a><a href="/map" class="rounded-lg px-3 py-2 text-[15px] font-medium no-underline hover:bg-surface-2 hover:text-ink text-ink-2">
+                  Map
+                </a><a href="/docs" aria-current="page" class="rounded-lg px-3 py-2 text-[15px] font-medium no-underline hover:bg-surface-2 hover:text-ink bg-surface-2 font-semibold text-ink">
+                  Docs
+                </a>
+        </nav>
+        <div class="ml-auto w-full max-w-[300px] min-w-[200px] flex-1 sm:flex-none">
+          <style>astro-island,astro-slot,astro-static-slot{display:contents}</style><script>(()=>{var l=(n,t)=>{let i=async()=>{await(await n())()},e=typeof t.value=="object"?t.value:void 0,s={timeout:e==null?void 0:e.timeout};"requestIdleCallback"in window?window.requestIdleCallback(i,s):setTimeout(i,s.timeout||200)};(self.Astro||(self.Astro={})).idle=l;window.dispatchEvent(new Event("astro:idle"));})();</script><script>(()=>{var g=Object.defineProperty;var w=(a,s,c)=>s in a?g(a,s,{enumerable:!0,configurable:!0,writable:!0,value:c}):a[s]=c;var l=(a,s,c)=>w(a,typeof s!="symbol"?s+"":s,c);var E=new Set(["__proto__","constructor","prototype"]);{let a={0:t=>y(t),1:t=>c(t),2:t=>new RegExp(t),3:t=>new Date(t),4:t=>new Map(c(t)),5:t=>new Set(c(t)),6:t=>BigInt(t),7:t=>new URL(t),8:t=>new Uint8Array(t),9:t=>new Uint16Array(t),10:t=>new Uint32Array(t),11:t=>Number.POSITIVE_INFINITY*t},s=t=>{let[p,e]=t;return p in a?a[p](e):void 0},c=t=>t.map(s),y=t=>typeof t!="object"||t===null?t:Object.fromEntries(Object.entries(t).map(([p,e])=>[p,s(e)]));class f extends HTMLElement{constructor(){super(...arguments);l(this,"Component");l(this,"hydrator");l(this,"hydrate",async()=>{var b;if(!this.hydrator||!this.isConnected)return;let e=(b=this.parentElement)==null?void 0:b.closest("astro-island[ssr]");if(e){e.addEventListener("astro:hydrate",this.hydrate,{once:!0});return}let r=this.querySelectorAll("astro-slot"),n={},d=this.querySelectorAll("template[data-astro-template]");for(let o of d){let i=o.closest(this.tagName);i!=null&&i.isSameNode(this)&&(n[o.getAttribute("data-astro-template")||"default"]=o.innerHTML,o.remove())}for(let o of r){let i=o.closest(this.tagName);i!=null&&i.isSameNode(this)&&(n[o.getAttribute("name")||"default"]=o.innerHTML)}let u;try{u=this.hasAttribute("props")?y(JSON.parse(this.getAttribute("props"))):{}}catch(o){let i=this.getAttribute("component-url")||"<unknown>",v=this.getAttribute("component-export");throw v&&(i+=` (export ${v})`),console.error(`[hydrate] Error parsing props for component ${i}`,this.getAttribute("props"),o),o}let h;await this.hydrator(this)(this.Component,u,n,{client:this.getAttribute("client")}),this.removeAttribute("ssr"),this.dispatchEvent(new CustomEvent("astro:hydrate"))});l(this,"unmount",()=>{this.isConnected||this.dispatchEvent(new CustomEvent("astro:unmount"))})}disconnectedCallback(){document.removeEventListener("astro:after-swap",this.unmount),document.addEventListener("astro:after-swap",this.unmount,{once:!0})}connectedCallback(){if(!this.hasAttribute("await-children")||document.readyState==="interactive"||document.readyState==="complete")this.childrenConnectedCallback();else{let e=()=>{document.removeEventListener("DOMContentLoaded",e),r.disconnect(),this.childrenConnectedCallback()},r=new MutationObserver(()=>{var n;((n=this.lastChild)==null?void 0:n.nodeType)===Node.COMMENT_NODE&&this.lastChild.nodeValue==="astro:end"&&(this.lastChild.remove(),e())});r.observe(this,{childList:!0}),document.addEventListener("DOMContentLoaded",e)}}async childrenConnectedCallback(){let e=this.getAttribute("before-hydration-url");e&&await import(e),this.start()}getRetryImportUrl(e){let r=new URL(e,document.baseURI);return r.searchParams.set("astro-retry",Date.now().toString()),r.toString()}async importWithRetry(e){try{return await import(e)}catch(r){return await new Promise(n=>setTimeout(n,1e3)),import(this.getRetryImportUrl(e))}}handleHydrationError(e){let r=this.getAttribute("component-url"),n=new CustomEvent("astro:hydration-error",{cancelable:!0,bubbles:!0,composed:!0,detail:{error:e,componentUrl:r}});this.dispatchEvent(n)&&console.error(`[astro-island] Error hydrating ${r}`,e)}async start(){let e=JSON.parse(this.getAttribute("opts")),r=this.getAttribute("client");if(Astro[r]===void 0){window.addEventListener(`astro:${r}`,()=>this.start(),{once:!0});return}try{await Astro[r](async()=>{let n=this.getAttribute("renderer-url");try{let[d,{default:u}]=await Promise.all([this.importWithRetry(this.getAttribute("component-url")),n?this.importWithRetry(n):Promise.resolve({default:()=>()=>{}})]),h=this.getAttribute("component-export")||"default";if(h.includes(".")){this.Component=d;for(let m of h.split(".")){if(E.has(m)||!this.Component||typeof this.Component!="object"&&typeof this.Component!="function"||!Object.hasOwn(this.Component,m))throw new Error(`Invalid component export path: ${h}`);this.Component=this.Component[m]}}else{if(E.has(h))throw new Error(`Invalid component export path: ${h}`);this.Component=d[h]}return this.hydrator=u,this.hydrate}catch(d){return this.handleHydrationError(d),()=>{}}},e,this)}catch(n){this.handleHydrationError(n)}}attributeChangedCallback(){this.hydrate()}}l(f,"observedAttributes",["props"]),customElements.get("astro-island")||customElements.define("astro-island",f)}})();</script><astro-island uid="1Rj1rM" component-url="/_astro/SiteSearch.ClZyH2g3.js" component-export="default" renderer-url="/_astro/client.svelte.C-yeAsP6.js" props="{&quot;base&quot;:[0,&quot;/&quot;]}" ssr client="idle" opts="{&quot;name&quot;:&quot;SiteSearch&quot;,&quot;value&quot;:true}" await-children><!--[--><div class="relative"><input value="" type="search" placeholder="BRAF V600E…   Ctrl K" aria-label="Search a gene or variant" class="min-h-10 w-full rounded-lg border border-slate-300 bg-white px-3 text-[15px]"/> <!--[-1--><!--]--></div><!--]--><!--astro:end--></astro-island>
+        </div>
+      </div>
+      <p class="border-t border-line bg-surface px-4 py-1.5 text-center text-sm text-ink-2 sm:px-8 lg:px-14">
+            Read-only snapshot: no review actions.
+          </p>
+    </header>
+
+    <main class="mx-auto flex max-w-[1440px] min-w-0 flex-col px-4 py-8 sm:px-8 lg:px-14">
+      <h1 class="mb-6 font-display text-3xl font-semibold tracking-tight sm:text-4xl">This site&#39;s architecture</h1>
+      <div class="min-w-0 flex-1">
+        
+  <div class="flex flex-col gap-6 lg:flex-row lg:gap-8">
+    <nav class="text-sm lg:w-48 lg:shrink-0">
+      <ul class="flex flex-wrap gap-1 lg:block lg:space-y-1">
+        <li>
+              <a href="/docs/overview" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Overview
+              </a>
+            </li><li>
+              <a href="/docs/step1-input" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Step 1 — Input
+              </a>
+            </li><li>
+              <a href="/docs/step2-annotate" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Step 2 — Annotate
+              </a>
+            </li><li>
+              <a href="/docs/vocabulary" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Vocabulary
+              </a>
+            </li><li>
+              <a href="/docs/agreement" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Agreement
+              </a>
+            </li><li>
+              <a href="/docs/storage" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Storage
+              </a>
+            </li><li>
+              <a href="/docs/cli-reference" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                CLI reference
+              </a>
+            </li><li>
+              <a href="/docs/project-layout" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Project layout
+              </a>
+            </li><li>
+              <a href="/docs/site-architecture" class="block rounded px-2 py-1 bg-slate-100 font-medium">
+                This site&#39;s architecture
+              </a>
+            </li><li>
+              <a href="/docs/stats-metrics" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Stats page metrics
+              </a>
+            </li><li>
+              <a href="/docs/api" class="block rounded px-2 py-1 text-slate-600 hover:bg-slate-50">
+                Public API
+              </a>
+            </li>
+      </ul>
+    </nav>
+    <article class="prose prose-slate min-w-0 max-w-none prose-pre:overflow-x-auto">
+      <h2 id="two-build-targets-one-project">Two build targets, one project</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th></th><th><code>local</code> (<code>npm run dev</code> / <code>build:local</code>)</th><th><code>pages</code> (<code>npm run build:pages</code>)</th></tr></thead><tbody><tr><td><code>output</code></td><td><code>server</code> (<code>@astrojs/node</code> adapter)</td><td><code>static</code></td></tr><tr><td>Data source</td><td>live Postgres</td><td>a snapshot baked at build time</td></tr><tr><td>Data pages</td><td>rendered <strong>on demand</strong></td><td>prerendered</td></tr><tr><td>Write-back API routes</td><td>present</td><td>absent from the build</td></tr><tr><td>Review actions</td><td>visible</td><td>hidden (<code>PUBLIC_READONLY=true</code>)</td></tr></tbody></table>
+<p><strong>Data pages are not prerendered in the server target</strong>, and that row matters more than it looks.
+Their <code>getStaticPaths()</code> queries Postgres, so baking them would need a live database at image build
+time — which a deploy pipeline does not have — and would freeze the route list at that moment, so a
+variant annotated afterwards would have no page. The flag lives in
+<code>src/lib/prerender.ts</code>; docs pages come from a content collection and stay prerendered in both
+targets, because they read nothing and cannot change between deploys.</p>
+<p>The switch is one module: <code>src/lib/data/source.ts</code> exports <code>listGenes</code>, <code>listVariants</code>,
+<code>getVariantBundle</code>, <code>getRun</code> and <code>getStats</code>, with a Postgres implementation and a snapshot
+implementation behind it. Pages read their data server-side in <code>.astro</code> frontmatter and pass it down
+as props — there is no client-side <code>fetch</code> to an <code>/api/*</code> route for anything read-only, in either
+target. That is what makes the static build safe: no dead API call to fail, and the write-only forms
+simply are not rendered. Only the review-submission endpoint is genuinely dynamic, and it is only
+ever called from the local build.</p>
+<h2 id="deployment">Deployment</h2>
+<p><code>docker-compose.yml</code> is the deployable definition: Postgres, a one-shot <code>init</code> that applies the
+schema, and this site. It builds images and mounts nothing from the host, so it runs on a machine
+that has only this repository. <code>docker-compose.override.yml</code> sits beside it for development —
+<code>docker compose up</code> applies it automatically, a deployment does not — and replaces the built images
+with bind mounts and dev servers.</p>
+<p>Nothing in the deployment can start a run or holds a model API key: annotation is launched from the
+CLI only.</p>
+<p>Deployment for the static <code>pages</code> target never happens in CI. There is no database on a runner, so
+the build runs locally and <code>npx gh-pages -d dist</code> pushes the static output
+to the <code>gh-pages</code> branch. A pre-commit hook does this automatically when <code>site/</code> changes are staged
+— which means the Pages build has to work <em>before</em> committing site files, not after.</p>
+<h2 id="which-run-a-page-shows">Which run a page shows</h2>
+<p>A run usually covers one gene — so “the newest run in the database” holds one
+gene and nothing else. Filtering the whole site on it, which is what the data source used to do,
+made every other gene read as unannotated the moment anything was annotated.</p>
+<p>Pages therefore resolve the run <strong>per variant</strong>, through the <code>variant_latest_run</code> view: the most
+recent run that produced something usable for <em>that</em> variant, falling back to its most recent
+attempt when every run failed. A dead credential no longer blanks a page that had an answer
+yesterday, and an error that is the current state of a variant is still shown as one.</p>
+<p><code>?run=&#x3C;uuid></code> pins a variant page to a specific run. <code>RunHistory.svelte</code> renders the switcher — a
+line under the breadcrumb that opens into every run that ever annotated this variant, failures
+included, with <code>n_usable of n_attempted</code>, the panel, the cost and the consensus band for each. It is shown
+even when there is only one run: on a page with no history to browse, the line is the only thing
+saying when the answer was produced and with what.</p>
+<p><code>/runs/&#x3C;id></code> is the run itself — its configuration, the <strong>full text of the three prompts it asked
+with</strong>, its per-annotator results, and every variant it annotated, each linking back pinned to that
+run. A run written before <code>prompt_version</code> existed says so instead of showing nothing.</p>
+<p>Comparing two of them shows what was actually asked, per part: annotator template, arbiter template,
+vocabulary — each <code>identical</code>, or a line diff, or “text not kept” for a run written before
+<code>prompt_version</code> existed. The bodies are fetched by hash, so runs that asked the same question ship
+one copy rather than one per run. <code>?run=</code> does nothing in the Pages build, which exports a single
+run and therefore renders no switcher.</p>
+<h2 id="the-snapshot">The snapshot</h2>
+<p><code>oncomechanome export-snapshot</code> writes the Pages data set: complete runs for a handful of genes, chosen
+so that every state the viewer can render is exercised — the least agreed-on variants of each gene
+first, one <code>covered: false</code> answer, one answer that needed shape repairs. Consensus bands are
+derived at build time from each variant’s label Jaccard, so the snapshot carries no copy of the
+thresholds. It carries the real model ids per
+candidate and the <code>annotator_stats</code> rows; without those the identity reveal and the stats page would
+be dead on Pages.</p>
+<h2 id="anonymity-is-presentational">Anonymity is presentational</h2>
+<p>Annotators are labelled <strong>A, B, C, …</strong> by default, and clicking a tab label reveals which model wrote
+it. The bundle always carries <code>model</code> and <code>provider</code>, so revealing is a render-time change and never
+a refetch, and the choice persists for the session in <code>localStorage</code>.</p>
+<p>This mirrors the pipeline exactly: the arbiter is shown anonymous candidates so it weighs arguments
+rather than authors, and the database stores the real identity because per-annotator results are
+one of the outputs. The site hides identity for a first read and gives it up on request, rather than
+either forcing it on you or discarding it.</p>
+<p>The <a href="/stats">Stats</a> page shows models by name — comparing them is the whole point of that page.</p>
+<h2 id="rendering-a-chain">Rendering a chain</h2>
+<p><code>MechanismGraph.svelte</code> lays the graph out by causal depth (longest-path from a root) and draws the
+edges as absolutely-positioned SVG bezier curves over the cards, convergence included. Each card
+carries the label with its slot values, the <code>target</code>, the quantity when a source gave one, the note,
+and the evidence — with the quote and a link resolving the PMID, PMCID or DOI, so a curator can
+check a quote, or the figure behind a quantity, in one click. That is the point of requiring verbatim quotes at all.</p>
+<p>The renderer is a direct port of the standalone viewer built during the design phase; the layout and
+edge-drawing were already tuned there, so only the <code>window.resize</code> re-render was replaced (by a
+<code>ResizeObserver</code>).</p>
+<p>The <strong>Compare</strong> tab colours each step by how many annotators proposed it — <code>k of N</code>, read from the
+stored agreement, not from a three-way special case — which is what makes an S2 “same destination,
+different route” visible at a glance.</p>
+<h2 id="shapes-and-generated-data">Shapes and generated data</h2>
+<p><code>site/src/lib/data/types.ts</code> mirrors <code>oncomechanome/chain/schemas.py</code> by hand: what a page needs is a
+bundle — every answer for one variant plus the agreement — and that join has no counterpart in
+Python. <code>oncomechanome export-schema</code> prints the exact JSON Schema a model is held to, for checking.</p>
+<p>The <a href="/docs/vocabulary">Vocabulary</a> page and <code>src/lib/vocabularyData.ts</code> are generated by
+<code>scripts/export_docs.py</code> — the documentation cannot drift from what the models are shown, because it
+is produced from the same module.</p>
+<h2 id="human-review">Human review</h2>
+<p>The priority queue lists what the panel could not settle: a split panel, an arbiter that found the
+vocabulary did not fit, or no valid answer at all — ordered least-corroborated first. Reviews are written to
+<code>human_review</code>, separate from the pipeline’s own rows, so annotations stay immutable and
+reproducible.</p>
+<p>The blind-review workflow that existed for the previous pipeline has not been rebuilt. It made a
+curator answer before seeing the model’s classification, which was a single categorical guess; the
+equivalent question against a mechanism chain is a different one — whether each step is right, on
+the right partner, and whether its quote and its quantity support it — and it should be designed
+rather than ported.</p>
+      
+      
+    </article>
+  </div>
+
+      </div>
+      <footer class="mt-14 border-t border-line pt-4.5 pb-7 text-sm text-ink-3">
+  <div class="flex flex-col gap-1 sm:flex-row sm:flex-wrap sm:items-baseline sm:gap-x-4">
+    <span>
+      Benoît de Witte ·
+      <a href="mailto:benoit.de.witte@ulb.be">benoit.de.witte@ulb.be</a>
+    </span>
+    <span>3BIO &amp; IRIBHM, Université libre de Bruxelles</span>
+    <span>Funded by F.R.S.-FNRS Télévie</span>
+  </div>
+</footer>
+    </main>
+  </body>
+</html>
